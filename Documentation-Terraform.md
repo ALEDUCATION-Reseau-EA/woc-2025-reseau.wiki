@@ -32,6 +32,13 @@ Il faut absolument retenir l'id du token et le secret qui ne s'affiche qu'une fo
 ![image](https://github.com/user-attachments/assets/0d0da956-d581-4c6b-aaae-9fe2c45f4e4d)
 
 
+## Créer une template de VM
+
+Dans un stockage (de préférence commun en cas de cluster), ajoutez une template de vm en cliquant sur CT template puis Templates qui proposent des VM toutes faites. 
+
+Notez qu'il est possible de créer une vm et d'en faire une template. 
+
+
 # Terraform sur son PC en local
 En local il faut installer Terraform : 
 ```bash 
