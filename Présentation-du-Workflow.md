@@ -1,18 +1,27 @@
 # Présentation du Workflow
 Notre Workflow se présente sous la forme d'un tableau Kaban. Voici les différentes colonnes du tableau ainsi que leurs définitions : 
-- Backlog : 
+- Backlog : US ou TT brut
 - Ready : US ou TT en attente d'assignation
 - In Progress : US ou TT assignées à une personne 
 - In review : US ou TT en attente d'une review
 - Done : US ou TT qui a été vérifiée et finie
 
+<img width="1426" alt="Capture d’écran 2025-02-03 à 13 43 11" src="https://github.com/user-attachments/assets/2d8a6be5-a08c-4f40-97e1-4167f1a90dbf" />
+
 # Description des Users Story et Tâches Techniques
+Création d'une US ou d'une TT : 
 - Titre de la US ou TT
 - Description : En tant que ..., je veux ..., afin de ...
 - Collaborateurs impliqués 
-- Assignation de reviewers
+
+<img width="1264" alt="Capture d’écran 2025-02-03 à 13 56 07" src="https://github.com/user-attachments/assets/42a21259-5333-42e9-b6e8-f4fdf0cfc9dc" />
+
+Une fois que l'US ou la TT est finie : 
+- Assignation d'un ou plusieurs reviewers impliqués dans le même domaine 
 
 # Gestion des branches 
+La structure de nos branches se présente comme ceci : 
+- Branche main > Branche develop > Branches individuelles
 Règles de bases : 
 - Pas de modification de la branche main.
 - Pas de modification de la branche develop. Il faut donc faire une pull request et ne pas oublier la correction des conflits. 
@@ -25,8 +34,16 @@ Règles de bases :
 # Organisation des Issues liées à du code
 Pour la création des Issues : 
 - Description de l'issue via le template déjà prédéfini 
+
+<img width="789" alt="Capture d’écran 2025-02-03 à 14 06 10" src="https://github.com/user-attachments/assets/42f280a9-041d-43ca-82d3-ba3456301d89" />
+
 - Bien faire attention de correctement assigner les différents paramètres (label, type, project, assignation, éventuellement milestone) en restant cohérent. 
-- Une fois l'issue créée, bien faire attention de la mettre dans la colonne correspondante avec une priorité cohérente et l'organisation correspondante. 
+
+<img width="792" alt="Capture d’écran 2025-02-03 à 14 07 16" src="https://github.com/user-attachments/assets/29034fe0-58bf-4012-b4dc-6390ae10862d" />
+
+- Une fois l'issue créée, bien faire attention de la mettre dans la colonne correspondante avec une priorité cohérente et l'organisation correspondante.
+ 
+<img width="1259" alt="Capture d’écran 2025-02-03 à 14 11 02" src="https://github.com/user-attachments/assets/08488663-a705-4104-ba6c-f047c0496024" />
 
 
 # Utilisation des Pull Requests 
