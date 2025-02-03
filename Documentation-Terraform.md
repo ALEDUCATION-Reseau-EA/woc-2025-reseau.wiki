@@ -8,4 +8,25 @@
 
 
 ## Créer un User ProMox
+
+Après être connecté à l'interface graphique via un navigateur. 
+
+Il faut aller dans Datacenter>Users et créer un nouvel utilisateur (ex:`terraform@pve`)
+
 ![image](https://github.com/user-attachments/assets/c9f43580-896e-4ac7-a264-cda7f61d0165)
+
+![image](https://github.com/user-attachments/assets/a7ba58ad-83c0-48a5-8589-5ee5f72db77f)
+
+le nouvel utilisateur s'affiche 
+
+![image](https://github.com/user-attachments/assets/366487ac-3b6b-485f-9bbd-77c01d67c606)
+
+ensuite il faut aller dans API Tokens il faut gènèrer un token API
+
+![image](https://github.com/user-attachments/assets/63eb1eaf-9222-4dc1-bb8f-5b8009c5bf3f)
+
+Il faut absolument retenir l'id du token et le secret qui ne s'affiche qu'une fois.
+
+
+!!! Le secret affiché ici est un exemple et n'est donc pas effectif.
+![image](https://github.com/user-attachments/assets/0d0da956-d581-4c6b-aaae-9fe2c45f4e4d)
