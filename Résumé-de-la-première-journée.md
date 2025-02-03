@@ -64,5 +64,10 @@ Création du script postgre de la création
 Initialisation du squelette frontend et création du repository web  
 
 
+### 📌 8. Documentation LDAP/AD  
+Travail de recherche et documentation sur les futures technologies utilisées.  
+
+### 📌 9. Topologie réseau  
+
 
 
