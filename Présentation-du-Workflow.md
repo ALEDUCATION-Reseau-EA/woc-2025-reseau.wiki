@@ -1,4 +1,4 @@
-# Présentation du Workflow
+# 📌 1.Présentation du Workflow
 Notre Workflow se présente sous la forme d'un tableau Kaban. Voici les différentes colonnes du tableau ainsi que leurs définitions : 
 - Backlog : US ou TT brut
 - Ready : US ou TT en attente d'assignation
@@ -8,7 +8,7 @@ Notre Workflow se présente sous la forme d'un tableau Kaban. Voici les différe
 
 <img width="1426" alt="Capture d’écran 2025-02-03 à 13 43 11" src="https://github.com/user-attachments/assets/2d8a6be5-a08c-4f40-97e1-4167f1a90dbf" />
 
-# Description des Users Story et Tâches Techniques
+# 📌 2.Description des Users Story et Tâches Techniques
 Création d'une US ou d'une TT : 
 - Titre de la US ou TT
 - Description : En tant que ..., je veux ..., afin de ...
@@ -19,7 +19,7 @@ Création d'une US ou d'une TT :
 Une fois que l'US ou la TT est finie : 
 - Assignation d'un ou plusieurs reviewers impliqués dans le même domaine 
 
-# Gestion des branches 
+# 📌 3.Gestion des branches 
 La structure de nos branches se présente comme ceci : 
 - Branche main > Branche develop > Branches individuelles
 => Mettre un screen pour que ça soit plus propre 
@@ -29,11 +29,11 @@ Règles de bases :
 - Pas de modification de la branche develop. Il faut donc faire une pull request et ne pas oublier la correction des conflits. 
 - Les branches individuelles ou en groupes doivent partir de la branche develop via une pull request. Il ne faut donc pas merge ou push directement pour éviter les conflits de versions et permettre la vérification par quelqu'un d'autre. 
 
-# Ajout des Tâches ne nécessitant pas de code 
+# 📌 4.Ajout des Tâches ne nécessitant pas de code 
 - L'ajout se fait directement depuis le backlog 
 - Edit des différentes propriétés en restant cohérent
 
-# Organisation des Issues liées à du code
+# 📌 5.Organisation des Issues liées à du code
 Pour la création des Issues : 
 - Description de l'issue via le template déjà prédéfini 
 
@@ -48,7 +48,7 @@ Pour la création des Issues :
 <img width="1259" alt="Capture d’écran 2025-02-03 à 14 11 02" src="https://github.com/user-attachments/assets/08488663-a705-4104-ba6c-f047c0496024" />
 
 
-# Utilisation des Pull Requests 
+# 📌 6.Utilisation des Pull Requests 
 - Titre clair permettant d'identifier simplement la fonctionnalité ou le bug 
 - Description complète avec référence à l'issue correspondante
 - Assignation d'un Reviewer pour la validation
