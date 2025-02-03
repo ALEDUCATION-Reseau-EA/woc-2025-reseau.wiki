@@ -79,8 +79,6 @@ provider "proxmox" {
   pm_api_token_secret = "<TOKEN_SECRET>"
   pm_tls_insecure = true
 }
-
-
 ```
 remplacez <IP_PROXMOX>, <TOKEN_ID> et <TOKEN_SECRET>
 
@@ -108,6 +106,5 @@ resource "proxmox_vm_qemu" "test_vm" {
     size    = "10G"
   }
 }
-
-
 ```
+Remplacez ubuntu-template par le nom de la template existante. 
