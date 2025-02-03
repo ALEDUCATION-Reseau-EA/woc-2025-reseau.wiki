@@ -22,6 +22,7 @@ Règles de bases :
 Pour la création des Issues : 
 - Description de l'issue via le template déjà prédéfini 
 - Bien faire attention de correctement assigner les différents paramètres (label, type, project, assignation, éventuellement milestone) en restant cohérent. 
+- Une fois l'issue créée, bien faire attention de la mettre dans la colonne correspondante avec une priorité cohérente et l'organisation correspondante. 
 
 
 # Utilisation des Pull Requests 
