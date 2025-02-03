@@ -16,3 +16,5 @@
 8️⃣ 16h30 - 16h45 : réunion de fin d'aprem avec l'ensemble du groupe concernant la présentation de la topologie réseau
 
 9️⃣ 16h45 - 18h : travail sur les tâches personnelles 
+
+# Détails des différentes tâches effectuées 
