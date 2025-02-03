@@ -57,4 +57,12 @@ Et deux des autres pc ne fonctionne pas correctement. L'insallation fonctionne m
 Création du script postgre de la création
 
 
+### 📌 6. Maquette Web  
+![image](https://github.com/user-attachments/assets/c3dfaf11-8d5f-4d27-ae19-6caf42701bf2)  
+
+### 📌 7. Site web  
+Initialisation du squelette frontend et création du repository web  
+
+
+
 
