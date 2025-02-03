@@ -30,20 +30,20 @@ Effectuer des Pull Requests pour intégrer les modifications, accompagnées de r
 Pour cette partie, un travail de recherche à été fait au préalable avant de commencer à le mettre en application. Cela comprend les différentes technologies à mettre en place sur par exemple le Firewall, l’authentification et la gestion des accès (LDAP/AD), sécurisation du service web et du proxy, mise en place d’un VPN sécurisé, un outil de surveillance et de logging.  
 
 ### 📌 3. Technologie IaC  
-Nous avons réfléchis à la mise en place de l'infrastructure en tant que code (IaC) en utilisant plusieurs outils : 
-Outils et Technologies :  
-Git pour la gestion du code.  
-Proxmox API pour interagir avec l’hyperviseur.  
-Terraform pour la création et la gestion des VMs.  
-Ansible pour la configuration automatique des VMs.  
-Packer pour créer des images préconfigurées.  
+Nous avons réfléchis à la mise en place de l'infrastructure en tant que code (IaC) en utilisant plusieurs outils :  
+Outils et Technologies :    
+* Git pour la gestion du code.  
+* Proxmox API pour interagir avec l’hyperviseur.  
+* Terraform pour la création et la gestion des VMs.  
+* Ansible pour la configuration automatique des VMs.  
+* Packer pour créer des images préconfigurées.  
 Organisation du Workflow Git :
-Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD.
+* Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD.
 Déploiement Automatisé :
-Utilisation de Terraform pour créer les VMs sur Proxmox.
-Provisionnement des VMs avec Ansible (ex. installation de Nginx).
-Automatisation complète du processus via GitHub Actions.
-Création d’images optimisées avec Packer pour accélérer les déploiements futurs.  
+* Utilisation de Terraform pour créer les VMs sur Proxmox.
+* Provisionnement des VMs avec Ansible (ex. installation de Nginx).
+* Automatisation complète du processus via GitHub Actions.
+* Création d’images optimisées avec Packer pour accélérer les déploiements futurs.  
 
 ### 📌 4. Installation de proxmox  
 Nous avons réussis à installer proxmox sur un serveur, sur trois autres serveurs nous avons eus des problèmes techniques. Sur un des trois il y a eu un problèmes  de Frequency out of range   
