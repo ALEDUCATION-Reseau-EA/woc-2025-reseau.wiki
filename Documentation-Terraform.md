@@ -90,27 +90,22 @@ remplacez <IP_PROXMOX>, <TOKEN_ID> et <TOKEN_SECRET>
 
 main.tf
 ```
-resource "proxmox_vm_qemu" "test_vm" {
-  name        = "terraform-vm"
-  target_node = "pve"
-  vmid        = 100
-  clone       = "ubuntu-template"
-
-  os_type = "cloud-init"
-  cores   = 2
-  memory  = 2048
-
-  network {
-    model  = "virtio"
-    bridge = "vmbr0"
-  }
-
-  disk {
-    type    = "scsi"
-    storage = "local-lvm"
-    size    = "10G"
+resource "proxmox_lxc" "test_lxc" {
+  hostname      = "test-lxc"
+  target_node   = "pve"
+  ostemplate    = "ubuntu-20.04-standard.tar.zst" # Remplacez par le chemin exact
+  vmid          = 101
+  storage       = "local-lvm"
+  rootfs        = "local-lvm:4G"
+  cores         = 2
+  memory        = 1024
+  net {
+    name       = "eth0"
+    bridge     = "vmbr0"
+    ip         = "dhcp"
   }
 }
+
 ```
 Remplacez ubuntu-template par le nom de la template existante. 
 
