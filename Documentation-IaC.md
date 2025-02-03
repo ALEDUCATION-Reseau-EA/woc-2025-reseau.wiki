@@ -173,7 +173,7 @@ Pour éviter de tout réinstaller à chaque fois, on peut créer une image avec 
     ]
   }]
 }
-
+```
 
 ## 🚀 **Générer une image**
 ```bash
