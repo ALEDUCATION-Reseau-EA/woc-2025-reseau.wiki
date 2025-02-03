@@ -18,3 +18,43 @@
 9️⃣ 16h45 - 18h : travail sur les tâches personnelles 
 
 # Détails des différentes tâches effectuées 
+
+1. Configuration et organisation du Workflow
+Nous avons mis en place une organisation de Workflow afin que tout le monde suive la même ligne directrice. Cette structure simple repose sur les éléments suivants :
+Décrire précisément les user stories et les tâches techniques.
+Utiliser les branches de manière uniforme par toute l'équipe.
+Créer des Issues pour chaque ajout de code, amélioration ou problème rencontré.
+Effectuer des Pull Requests pour intégrer les modifications, accompagnées de revues de code si nécessaire.  
+  
+2. Répertorier les sécuritées à mettre en place
+Pour cette partie, un travail de recherche à été fait au préalable avant de commencer à le mettre en application. Cela comprend les différentes technologies à mettre en place sur par exemple le Firewall, l’authentification et la gestion des accès (LDAP/AD), sécurisation du service web et du proxy, mise en place d’un VPN sécurisé, un outil de surveillance et de logging.  
+
+3. Technologie IaC
+Nous avons réfléchis à la mise en place de l'infrastructure en tant que code (IaC) en utilisant plusieurs outils : 
+Outils et Technologies :
+Git pour la gestion du code.
+Proxmox API pour interagir avec l’hyperviseur.
+Terraform pour la création et la gestion des VMs.
+Ansible pour la configuration automatique des VMs.
+Packer pour créer des images préconfigurées.
+Organisation du Workflow Git :
+Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD.
+Déploiement Automatisé :
+Utilisation de Terraform pour créer les VMs sur Proxmox.
+Provisionnement des VMs avec Ansible (ex. installation de Nginx).
+Automatisation complète du processus via GitHub Actions.
+Création d’images optimisées avec Packer pour accélérer les déploiements futurs.  
+
+4. Installation de proxmox
+Nous avons réussis à installer proxmox sur un serveur, sur trois autres serveurs nous avons eus des problèmes techniques. Sur un des trois il y a eu un problèmes  de Frequency out of range   
+
+![Capture d'écran 2025-02-03 172759](https://github.com/user-attachments/assets/c3050924-a0c3-4d25-9eb2-34422eab0035)  
+
+
+Et deux des autres pc ne fonctionne pas correctement. L'insallation fonctionne mais au moment de boot, cela ne fonctionne plus.  
+
+5. Création de la DB
+Création du script postgre de la création
+
+
+
