@@ -21,7 +21,7 @@ le nouvel utilisateur s'affiche
 
 ![image](https://github.com/user-attachments/assets/366487ac-3b6b-485f-9bbd-77c01d67c606)
 
-ensuite il faut aller dans API Tokens il faut gènèrer un token API
+ensuite il faut aller dans API Tokens il faut gènèrer un token API !!!! Attention décochez le Privilege separation.
 
 ![image](https://github.com/user-attachments/assets/63eb1eaf-9222-4dc1-bb8f-5b8009c5bf3f)
 
