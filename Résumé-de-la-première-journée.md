@@ -31,12 +31,12 @@ Pour cette partie, un travail de recherche à été fait au préalable avant de 
 
 ### 📌 3. Technologie IaC  
 Nous avons réfléchis à la mise en place de l'infrastructure en tant que code (IaC) en utilisant plusieurs outils : 
-Outils et Technologies :
-Git pour la gestion du code.
-Proxmox API pour interagir avec l’hyperviseur.
-Terraform pour la création et la gestion des VMs.
-Ansible pour la configuration automatique des VMs.
-Packer pour créer des images préconfigurées.
+Outils et Technologies :  
+Git pour la gestion du code.  
+Proxmox API pour interagir avec l’hyperviseur.  
+Terraform pour la création et la gestion des VMs.  
+Ansible pour la configuration automatique des VMs.  
+Packer pour créer des images préconfigurées.  
 Organisation du Workflow Git :
 Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD.
 Déploiement Automatisé :
