@@ -57,12 +57,50 @@ Il faut créer un dossier contenant deux fichiers :
 
 **provider.tf**
 ```
+terraform {
+  required_providers {
+    proxmox = {
+      source  = "Telmate/proxmox"
+      version = "~> 2.9.11"
+    }
+  }
+}
+
+provider "proxmox" {
+  pm_api_url      = "https://<IP_PROXMOX>:8006/api2/json"
+  pm_api_token_id = "terraform@pam!<TOKEN_ID>"
+  pm_api_token_secret = "<TOKEN_SECRET>"
+  pm_tls_insecure = true
+}
 
 
 ```
+remplacez <IP_PROXMOX>, <TOKEN_ID> et <TOKEN_SECRET>
+
 
 main.tf
 ```
+resource "proxmox_vm_qemu" "test_vm" {
+  name        = "terraform-vm"
+  target_node = "pve"
+  vmid        = 100
+  clone       = "ubuntu-template"
+
+  os_type = "cloud-init"
+  cores   = 2
+  memory  = 2048
+
+  network {
+    model  = "virtio"
+    bridge = "vmbr0"
+  }
+
+  disk {
+    type    = "scsi"
+    storage = "local-lvm"
+    size    = "10G"
+  }
+}
 
 
 ```
