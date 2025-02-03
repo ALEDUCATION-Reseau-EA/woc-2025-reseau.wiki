@@ -111,3 +111,8 @@ resource "proxmox_vm_qemu" "test_vm" {
 }
 ```
 Remplacez ubuntu-template par le nom de la template existante. 
+
+
+
+# Errors !!! 
+![image](https://github.com/user-attachments/assets/8dadd33c-b914-4ea0-9483-69ee18f0e76c)
