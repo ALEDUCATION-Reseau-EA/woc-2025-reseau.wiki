@@ -18,7 +18,11 @@ Règles de bases :
 - Pas de modification de la branche develop. Il faut donc faire une pull request et ne pas oublier la correction des conflits. 
 - Les branches individuelles ou en groupes doivent partir de la branche develop via une pull request. Il ne faut donc pas merge ou push directement pour éviter les conflits de versions et permettre la vérification par quelqu'un d'autre. 
 
-# Organisation des Issues 
+# Ajout des Tâches ne nécessitant pas de code 
+- L'ajout se fait directement depuis le backlog 
+- Edit des différentes propriétés en restant cohérent
+
+# Organisation des Issues liées à du code
 Pour la création des Issues : 
 - Description de l'issue via le template déjà prédéfini 
 - Bien faire attention de correctement assigner les différents paramètres (label, type, project, assignation, éventuellement milestone) en restant cohérent. 
