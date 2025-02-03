@@ -194,5 +194,3 @@ packer build template.json
 ✅ Déploiement rapide et reproductible  
 ✅ Sécurisation et centralisation dans Git  
 ✅ Adapté aux grandes infrastructures  
-
-Tu peux tester cette architecture pour gérer un environnement **Proxmox** avec **IaC** efficacement. 🚀
