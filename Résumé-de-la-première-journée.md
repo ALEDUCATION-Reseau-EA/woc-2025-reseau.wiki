@@ -31,7 +31,7 @@ Pour cette partie, un travail de recherche à été fait au préalable avant de 
 
 ### 📌 3. Technologie IaC  
 Nous avons réfléchis à la mise en place de l'infrastructure en tant que code (IaC) en utilisant plusieurs outils :  
-**Outils et Technologies : **   
+**Outils et Technologies :**   
 * Git pour la gestion du code.  
 * Proxmox API pour interagir avec l’hyperviseur.  
 * Terraform pour la création et la gestion des VMs.  
