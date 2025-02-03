@@ -1,4 +1,4 @@
-# Programme de la première journée 
+# Résumé de la première journée 
 1️⃣ 8h30 - 9h : présentation du projet par Madame Vrooman 
 
 2️⃣ 9h - 10h10 : définition des différents rôles et création de la charte de groupe
