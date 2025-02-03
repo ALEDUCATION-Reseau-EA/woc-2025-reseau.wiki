@@ -41,4 +41,28 @@ Si ne marche pas :
 ```bash 
 snap install terraform --classic
 ```
+## Vérifier l'installation 
+```
+terraform -v
+```
+![image](https://github.com/user-attachments/assets/65717af8-4e1a-4616-8603-7a83955e32dc)
 
+## Configuration Locale Terraform 
+
+![image](https://github.com/user-attachments/assets/beef8ab3-9025-474c-834c-a5f93bf3020b)
+
+Il faut créer un dossier contenant deux fichiers : 
+* `main.tf` qui va gèrer la définition des VMs
+* `provider.tf` qui va définir le provider (Proxmox, Docker, etc...)
+
+**provider.tf**
+```
+
+
+```
+
+main.tf
+```
+
+
+```
