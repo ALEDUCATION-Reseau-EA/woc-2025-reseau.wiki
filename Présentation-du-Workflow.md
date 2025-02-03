@@ -22,6 +22,7 @@ Une fois que l'US ou la TT est finie :
 # Gestion des branches 
 La structure de nos branches se présente comme ceci : 
 - Branche main > Branche develop > Branches individuelles
+=> Mettre un screen pour que ça soit plus propre 
 
 Règles de bases : 
 - Pas de modification de la branche main.
