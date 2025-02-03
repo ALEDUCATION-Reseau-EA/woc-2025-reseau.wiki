@@ -167,3 +167,22 @@ helpful if you could report the crash with the plugin's maintainers so that it
 can be fixed. The output above should help diagnose the issue.
 
 ```
+
+
+
+```
+Plan: 1 to add, 0 to change, 0 to destroy.
+proxmox_vm_qemu.test_vm: Creating...
+proxmox_vm_qemu.test_vm: Still creating... [10s elapsed]
+proxmox_vm_qemu.test_vm: Still creating... [20s elapsed]
+proxmox_vm_qemu.test_vm: Still creating... [30s elapsed]
+proxmox_vm_qemu.test_vm: Still creating... [40s elapsed]
+╷
+│ Error: KVM virtualisation configured, but not available. Either disable in VM configuration or enable in BIOS.
+│ 
+│   with proxmox_vm_qemu.test_vm,
+│   on main.tf line 1, in resource "proxmox_vm_qemu" "test_vm":
+│    1: resource "proxmox_vm_qemu" "test_vm" {
+│ 
+
+```
