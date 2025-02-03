@@ -32,7 +32,9 @@ Il faut absolument retenir l'id du token et le secret qui ne s'affiche qu'une fo
 ![image](https://github.com/user-attachments/assets/0d0da956-d581-4c6b-aaae-9fe2c45f4e4d)
 
 Dans Datacenter> Permissions donnez les roles adéquats à l'user. Ici admin mais vous pouvez créer des roles dans Datacenter>Roles
-![image](https://github.com/user-attachments/assets/ce8971a0-fa18-4229-b2c5-65ca2cade008)
+
+![image](https://github.com/user-attachments/assets/0942ad55-32a6-49d9-93f0-a7eb579d4b5d)
+
 
 
 ## Créer une template de VM
@@ -116,3 +118,5 @@ Remplacez ubuntu-template par le nom de la template existante.
 
 # Errors !!! 
 ![image](https://github.com/user-attachments/assets/8dadd33c-b914-4ea0-9483-69ee18f0e76c)
+
+J'avais mis des perm sur l'api mais en fait faut les mettre sur le user.
