@@ -68,7 +68,7 @@ resource "proxmox_vm_qemu" "vm1" {
     bridge = "vmbr0"
   }
 }
-
+```
 
 ## 🚀 **Exécuter Terraform**
 ```bash
