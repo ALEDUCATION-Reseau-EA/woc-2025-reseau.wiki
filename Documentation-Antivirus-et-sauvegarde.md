@@ -3,7 +3,7 @@
 ### Objectif:  
 Protéger les postes utilisateurs contre les malwares, ransomwares et attaques de phishing.  
   
-### Solutions:  
+### Solution:  
 Microsoft Defender for Endpoint (intégré avec Active Directory).  
   
 ### Actions:  
@@ -15,7 +15,7 @@ Microsoft Defender for Endpoint (intégré avec Active Directory).
 ## Antivirus pour les serveurs dans la zone interne  
 ### Serveurs concernés:  
 AD, Web interne, NTP, DB
-### Solutions:  
+### Solution:  
 ClamAV (openSource)  
 ### Actions:  
 Pour installer ClamAV sur les machines : sudo apt install clamav  
@@ -25,20 +25,35 @@ Planifier des analyses régulières : clamscan -r / --bell -i
 ## Antivirus pour les serveurs en DMZ  
 ### Serveurs concernés  
 Reverse proxy, DNS, Web externe, proxy  
-### Solutions:  
+### Solution:  
 ClamAV (openSource)  
 ### Actions:  
 Mêmes étapes que pour les serveurs internes.  
 Utilisez clamd pour la surveillance des fichiers.  
 Installez Fail2Ban pour bloquer les ips suspectes.  
 ## Protection machine management (Bastion)  
-### Solutions:  
+### Solution:  
 Microsoft Defender  
 ### Actions:  
 Activez la journalisation des accès.  
 
 # Implémentations des solutions de sauvegardes  
 ## Sauvegardes des serveurs critiques  
+### Serveurs concernés  
+Active Directory, base de donnée et proxy.  
+### Solution:  
+Veeam Backup & Replication  
+### Actions:  
+Installez Veeam sur un serveur dédié.  
+Ajoutez un stockage de sauvegarde.  
+
+## Sauvegarde des postes clients  
+### Solution:  
+Duplicati (openSource)  
+### Actions:  
+Installez Duplicati sur chaque poste client.  
+Ouvrez l'interface web de Duplicati (accessible localement sur http://localhost:8200)  
+Créez une nouvelle tâche de sauvegarde en sélectionnant les dossiers à sauvegarder et le lieu de stockage.  
 
 
 
