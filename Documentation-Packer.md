@@ -169,5 +169,5 @@ Packer va :
 
 # 📌 6. Convertir la VM en template 
 Commande à exécuter pour cloner le template pour créer de nouvelles VMs plus rapidement : 
-    qm template 9001
+    
     qm template 9001
