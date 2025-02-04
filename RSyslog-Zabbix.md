@@ -200,11 +200,10 @@ EXIT;
 ### 3️⃣ Installation de Zabbix Server et Agent
 
 ```bash
-sudo apt install wget -y
-wget https://repo.zabbix.com/zabbix/6.0/ubuntu/pool/main/z/zabbix-release/zabbix-release_6.0-3+ubuntu$(lsb_release -rs)_all.deb
-sudo dpkg -i zabbix-release_6.0-3+ubuntu$(lsb_release -rs)_all.deb
-sudo apt update
-sudo apt install zabbix-server-mysql zabbix-agent zabbix-frontend-php php-mysql zabbix-nginx-conf -y
+ wget https://repo.zabbix.com/zabbix/7.2/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_7.2+ubuntu24.04_all.deb
+ dpkg -i zabbix-release_latest_7.2+ubuntu24.04_all.deb
+ apt updat
+ apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-age
 ```
 
 ### 4️⃣ Importer les schémas de la base de données
