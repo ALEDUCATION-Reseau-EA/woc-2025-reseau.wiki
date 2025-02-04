@@ -9,6 +9,7 @@
 - [Topologie Réseau](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9seau)
 - [Documentation IaC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-IaC)
 - [Documentation Terraform](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Terraform)
+- [Documentation RSyslog et Zabbix](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)
 
 ## 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
