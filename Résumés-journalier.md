@@ -110,4 +110,5 @@ L'installation de proxmox est terminé sur tous les serveurs et les serveurs com
 ### 📌 7. Répertorier les sécurités a mettre en place  
 Le document détaille les éléments clés à mettre en place en termes de sécurité.  
 [DOC](https://docs.google.com/document/d/1LUWWmMQZRu7fI18SZiZVBjFFddDoobb7gBngOE11MW4/edit?usp=sharing)  
+
 </details>
