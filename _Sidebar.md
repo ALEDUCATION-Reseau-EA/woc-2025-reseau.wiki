@@ -14,6 +14,7 @@
 
 ## 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
+- [Documentation Packer](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Packer)
 
 ## 4. 📝 Guides & Bonnes Pratiques
 
