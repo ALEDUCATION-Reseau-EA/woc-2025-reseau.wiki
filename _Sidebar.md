@@ -13,6 +13,7 @@
 - [Documentation RSyslog et Zabbix](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)
 - [Documentation WireGuard](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Wiregard-documentation)  
 - [Documentation Antivirus et sauvegarde](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Antivirus-et-sauvegarde)
+- [Documentation Proxy](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
 
 ## 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
