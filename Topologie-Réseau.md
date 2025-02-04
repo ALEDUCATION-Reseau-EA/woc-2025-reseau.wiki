@@ -1,5 +1,4 @@
-
-![image](https://github.com/user-attachments/assets/aa9f3b38-a953-4cc4-9e6c-20f7ffa38cb7)
+![image](https://github.com/user-attachments/assets/63b8f8e3-f39c-484e-b8d4-4c2bb93b0495)
 
 ### Résumé de la topologie réseau :
 
