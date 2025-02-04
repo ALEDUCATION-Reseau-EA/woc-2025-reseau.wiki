@@ -83,7 +83,7 @@ L'objectif est de créer un template Windows Server 2022 sur Proxmox en automati
         }
       ]
     }
-Ce fichier décrit la configuration de la VM. 
+Ce fichier (proxmox-windows.json) décrit la configuration de la VM. 
 
 Voici les explications des différentes sections du fichier : 
 ### 🔨 Section builders 
