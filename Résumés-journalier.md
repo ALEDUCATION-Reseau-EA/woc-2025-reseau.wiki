@@ -1,3 +1,5 @@
+<details>
+<summary> Jour 1️⃣ </summary>
 # Résumé de la première journée 
 1️⃣ 8h30 - 9h : présentation du projet par Madame Vrooman 
 
@@ -77,4 +79,4 @@ La topologie réseau a été vérifiée par Monsieur Schalkwijk qui nous a deman
 https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9seau
 
 
-
+</details>
