@@ -52,7 +52,7 @@ Les difficultés rencontrées:
 
 ***
 
-# Définition des besoins pour connecter les 2 infra:
+## Définition des besoins pour connecter les 2 infra:
 
 - Accès aux ressources partagées
 - Interconnexion sécurisée des réseaux 
