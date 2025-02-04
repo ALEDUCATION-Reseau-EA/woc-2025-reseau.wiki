@@ -1,5 +1,5 @@
 <details>
-<summary> _**Jour 1**_ </summary> 
+<summary> Jour 1 </summary> 
    
 # Résumé de la première journée 
 1️⃣ 8h30 - 9h : présentation du projet par Madame Vrooman 
