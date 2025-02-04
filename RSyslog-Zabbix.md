@@ -122,11 +122,16 @@ Redémarrez Rsyslog :
 ```bash
 sudo systemctl restart rsyslog
 ```
+et faite
+
+```bash
+logger "coucou"
+```
 
 Vérifiez si les logs arrivent :
 
 ```bash
-ls /var/log/rsyslog/
+ls /var/log/rsyslog/hostname_de_la_machine/
 ```
 
 ---
