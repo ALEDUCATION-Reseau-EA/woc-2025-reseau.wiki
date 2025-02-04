@@ -20,8 +20,23 @@ AD, Web interne, NTP, DB
 ClamAV (openSource)  
 ### Actions:  
 Pour installer ClamAV sur les machines : sudo apt install clamav  
-Pour mettre à jour les signatures de virus : sudo freshclam  
-Planifier des analyses régulières : clamscan -r / --bell -i  
+sudo apt update  
+clamscan -r --bell -i /home/$USER  
+* Options utiles :
+-r : Analyse récursive des sous-dossiers.
+--bell : Fait un bip lorsqu'un virus est détecté.
+-i : N'affiche que les fichiers infectés.
+* Pour mettre à jour les signatures de virus : sudo freshclam  
+* Par défaut, ClamAV n'a pas de surveillance en temps réel. Pour l'activer :
+sudo systemctl enable clamav-daemon  
+sudo systemctl start clamav-daemon  
+sudo systemctl status clamav-daemon  
+
+* Pour planifier des vérifications automatiques:  
+0 2 * * * clamscan -r --bell -i /home/$USER >> /home/$USER/clamscan_results.txt  
+planifier une analyse quotidienne à 2h du matin  
+* Lister les tâches cron:  
+crontab -l
 
 ## Antivirus pour les serveurs en DMZ  
 ### Serveurs concernés  
