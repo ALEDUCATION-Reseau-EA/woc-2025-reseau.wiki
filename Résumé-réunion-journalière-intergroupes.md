@@ -5,9 +5,11 @@
 
 -Comment allons nous répartir la charge entre les différents serveurs ?
 
--Est ce que vous avez déjà réfléchie sur comment organiser les VLAN pour séparer les différents services ?
+-Comment arranger la connectivité avec l'autre entreprise ? 
 
--Quel rôle attribuer à chaque serveur
+-Comment arranger l'AD pour les deux groupes ?
+
+-Quel rôle attribuer à chaque serveur ?
 
 -Devons nous utiliser un stockage partagé entre les deux serveurs ?
 
