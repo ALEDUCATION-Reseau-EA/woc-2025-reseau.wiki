@@ -159,7 +159,9 @@ Ce fichier sera utilisé par Windows pour automatiser l'installation
 
 # 📌 5. Exécution
 Commande à exécuter : 
+
     packer build proxmox-windows.json
+
 Packer va : 
 - Créer une VM sur Proxmox 
 - Lancer une installation automatique de Windows Server 2022
