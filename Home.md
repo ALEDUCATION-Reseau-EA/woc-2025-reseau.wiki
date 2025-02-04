@@ -12,7 +12,6 @@
 - [Topologie Réseau](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9seau)
 - [Documentation IaC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-IaC)
 - [Documentation Terraform](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Terraform)
-- [Documentation Sécurité](https://docs.google.com/document/d/1LUWWmMQZRu7fI18SZiZVBjFFddDoobb7gBngOE11MW4/edit?usp=sharing)
 - [Documentation RSyslog et Zabbix](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)
 - [Documentation WireGuard](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Wiregard-documentation)
 
