@@ -68,6 +68,8 @@ Initialisation du squelette frontend et création du repository web
 Travail de recherche et documentation sur les futures technologies utilisées.  
 
 ### 📌 9. Topologie réseau  
+La topologie réseau a été vérifiée par Monsieur Schalkwijk qui nous a demandé d'effectuer de petits changements qui ont été fait.  
+https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9seau
 
 
 
