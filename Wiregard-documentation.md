@@ -4,8 +4,8 @@
 1. Accédez à **System** → **Packet Manager** → **Available Packages**.
 
 2. Recherchez **WireGuard** et installez-le.  
-→ Si vous rencontrez une erreur, rechargez la page.
- Cliquez sur "Confirm" et patientez jusqu'à ce que vous voyez cette page :
+→ Si vous rencontrez une erreur, rechargez la page.  
+→ Cliquez sur "Confirm" et patientez jusqu'à ce que vous voyez cette page :
 ![image](https://github.com/user-attachments/assets/f274e5d7-8d30-4b8e-95bb-b6bb9eebe369)
 
 
