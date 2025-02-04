@@ -81,3 +81,26 @@ https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9s
 
 
 </details>
+
+
+<details>
+<summary>Jour 2</summary>
+### 📌 1. Documentation choix du système de log  
+Choix entre les différents système de logs qu'on peut mettre en place qui prend en charge la possibilité de faire des recherches précise à travers nos logs.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)  
+### 📌 2. Documentation script et automatisation  
+Documentation sur la création de scripts pour l'automatisation de processus avec ansible.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)  
+### 📌 3. Feature/iac basics  
+Setup dans la branche principale de l'IaC et des différents outils, le but est de mettre en place le code avant même que les serveurs soient opérationnels et de tester localement afin d'avoir une idée et de gagner du temps.  
+### 📌 4. Terraform Documentation et Test VM Proxmox  
+Test de Terraform dans un environnement local et rédaction d'une documentation.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Terraform)  
+### 📌 5. Documentation Packer  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Packer)  
+### 📌 6. Installation de Proxmox  
+L'installation de proxmox est terminé sur tous les serveurs et les serveurs communiquent entre eux.  
+### 📌 7. Répertorier les sécurités a mettre en place  
+Le document détaille les éléments clés à mettre en place en termes de sécurité.  
+[DOC](https://docs.google.com/document/d/1LUWWmMQZRu7fI18SZiZVBjFFddDoobb7gBngOE11MW4/edit?usp=sharing)  
+</details>
