@@ -46,7 +46,7 @@ Nous avons enfin accès à nos serveurs, donc nos 4 serveurs sont maintenant up 
 
 ***
 
-Les difficultés rencontrées:
+## Les difficultés rencontrées
 
 - Nos serveurs n'étaient pas fonctionnels
 
