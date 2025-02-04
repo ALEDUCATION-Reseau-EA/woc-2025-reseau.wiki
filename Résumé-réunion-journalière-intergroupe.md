@@ -1,4 +1,4 @@
-# Résumé réunion journalière intergroupes
+# Résumé réunion journalière intergroupe
 ## Questions 
 
 -Quels services devons nous prioriser dans notre infrastructure ?
