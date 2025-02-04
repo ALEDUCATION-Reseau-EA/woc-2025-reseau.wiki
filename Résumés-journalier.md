@@ -36,10 +36,14 @@ Nous avons réfléchis à la mise en place de l'infrastructure en tant que code 
 * Proxmox API pour interagir avec l’hyperviseur.  
 * Terraform pour la création et la gestion des VMs.  
 * Ansible pour la configuration automatique des VMs.  
-* Packer pour créer des images préconfigurées.  
-**Organisation du Workflow Git :**
-* Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD.  
-**Déploiement Automatisé :**
+* Packer pour créer des images préconfigurées. 
+   
+**Organisation du Workflow Git :**  
+  
+* Structure du dépôt avec des dossiers dédiés pour Terraform, Ansible, Packer et les workflows GitHub Actions pour l'automatisation CI/CD. 
+   
+**Déploiement Automatisé :**  
+  
 * Utilisation de Terraform pour créer les VMs sur Proxmox.
 * Provisionnement des VMs avec Ansible (ex. installation de Nginx).
 * Automatisation complète du processus via GitHub Actions.
