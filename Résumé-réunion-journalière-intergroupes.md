@@ -49,8 +49,10 @@ Nous avons enfin accès à nos serveurs, donc nos 4 serveurs sont maintenant up 
 Les difficultés rencontrées:
 
 - Nos serveurs n'étaient pas fonctionnels
---------------------------------------------------------------------------------------------
-Définition des besoins pour connecter les 2 infra:
+
+***
+
+# Définition des besoins pour connecter les 2 infra:
 
 - Accès aux ressources partagées
 - Interconnexion sécurisée des réseaux 
