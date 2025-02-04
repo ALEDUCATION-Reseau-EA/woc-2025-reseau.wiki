@@ -11,7 +11,7 @@
 - [Documentation Terraform](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Terraform)
 
 ## 3. 🛠️ Déploiement et Automatisation
-- [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-and-automation)
+- [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
 
 ## 4. 📝 Guides & Bonnes Pratiques
 
