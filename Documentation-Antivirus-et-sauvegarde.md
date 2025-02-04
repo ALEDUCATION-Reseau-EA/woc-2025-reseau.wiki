@@ -11,6 +11,7 @@ Microsoft Defender for Endpoint (intégré avec Active Directory).
 * Créer une GPO pour le déploiement de Mircosoft Defender.  
 * Dans la GPO, activez la surveillance et les mises à jour automatiques.  
 * Planifier des analyses en dehors des heures de travails.  
+* https://www.youtube.com/watch?v=RSsSDtKJ3Co
 
 ## Antivirus pour les serveurs dans la zone interne  
 ### Serveurs concernés:  
