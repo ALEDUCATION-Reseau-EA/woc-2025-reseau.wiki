@@ -85,6 +85,30 @@ https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9s
 
 <details>
 <summary>Jour 2</summary>  
+
+# Résumé de la deuxième journée 
+
+1️⃣ 8h30 - 10h : Réunion avec Monsieur Schalkwijk pour régler les différents problèmes concernant les serveurs, Travail individuel, vérification du backlog et de l'assignation des tâches
+
+2️⃣ 10h - 10h10 : Réunion du matin avec l'ensemble du groupe 
+
+3️⃣ 10h10 - 11h40 : Travail sur les différentes tâches individuelles 
+
+4️⃣ 11h45 - 12h10 : Présentation du cybersecurity challenge
+
+5️⃣ 12h10 - 13h10 : Pause de midi 
+
+6️⃣ 13h10 - 15H : Travail sur les différentes tâches individuelles 
+
+7️⃣ 15h - 15h45 : Réunion avec Madame Vrooman concernant les stages, portfolios et TFE
+
+8️⃣ 15h50 - 16h45 : Travail sur les différentes tâches individuelles
+
+9️⃣ 16h45 - 17h15 : Réunion de fin de journée avec l'ensemble du groupe
+
+1️⃣0️⃣ 17h15 - 18h : Travail sur les différentes tâches individuelles
+
+# Détails des différentes tâches effectuées
   
 ### 📌 1. Documentation choix du système de log  
 Choix entre les différents système de logs qu'on peut mettre en place qui prend en charge la possibilité de faire des recherches précise à travers nos logs.  
