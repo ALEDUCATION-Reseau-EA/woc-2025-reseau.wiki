@@ -59,7 +59,7 @@ Nous avons réussis à installer proxmox sur un serveur, sur trois autres serveu
 ![Capture d'écran 2025-02-03 172759](https://github.com/user-attachments/assets/c3050924-a0c3-4d25-9eb2-34422eab0035)  
 
 
-Et deux des autres pc ne fonctionne pas correctement. L'insallation fonctionne mais au moment de boot, cela ne fonctionne plus.  
+Et deux des autres serveurs ne fonctionne pas correctement. L'insallation fonctionne mais au moment de boot, cela ne fonctionne plus.  
 
 ### 📌 5. Création de la DB  
 Création du script postgre de la création
