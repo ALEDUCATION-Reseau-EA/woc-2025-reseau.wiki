@@ -53,10 +53,10 @@ sudo systemctl status fail2ban
 * copie du fichier de configuration : sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local  
 * Edit le fichier de configuration : sudo nano /etc/fail2ban/jail.local  
 * Activer protection ssh : 
-`[sshd]
-enabled = true
-port    = ssh
-logpath = %(sshd_log)s
+`[sshd]  
+enabled = true  
+port    = ssh  
+logpath = %(sshd_log)s  
 maxretry = 3`  
 
 * Redémarrez Fail2ban pour appliquez les changements: sudo systemctl restart fail2ban  
