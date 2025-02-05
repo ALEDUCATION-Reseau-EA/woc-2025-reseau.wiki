@@ -111,7 +111,7 @@ ansible-galaxy init roles/nginx
 
 ### **Structure du rôle**
 ```
-site.yml                  # Playbook principal
+install_nginx.yml         # Playbook principal
 inventaire.ini            # Fichier d'inventaire
 roles/
 └── nginx/                # Nom du rôle
@@ -196,7 +196,7 @@ ansible-playbook -i inventory.ini install_nginx.yml
 
 ### **Tester le déploiement**
 ```bash
-curl http://10.1.1.10
+curl http://xxx.xxx.xxx.xxx
 ```
 ### **Automatisation des Playbooks**
 Exemple de script Bash "run_playbook.sh"
