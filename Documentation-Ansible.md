@@ -68,7 +68,8 @@ ssh user@hostname
 ### **Fichier d’inventaire (`/etc/ansible/hosts`)**
 Dans un environnement Proxmox avec **4 serveurs physiques** et plusieurs VMs par serveur :
 
-```[physical1]
+```
+[physical1]
 vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 
