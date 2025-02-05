@@ -148,7 +148,6 @@ nginx_port: 80
 
 ### **📌 `tasks/main.yml`**
 ```yaml
----
 - name: Installer Nginx
   apt:
     name: nginx
@@ -163,7 +162,6 @@ nginx_port: 80
 
 ### **📌 `handlers/main.yml`**
 ```yaml
----
 - name: Redémarrer Nginx
   service:
     name: nginx
@@ -177,7 +175,6 @@ Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle dire
 
 ### **Fichier `install_nginx.yml`**
 ```yaml
----
 - name: Déploiement et configuration de Nginx
   hosts: vms
   become: yes
