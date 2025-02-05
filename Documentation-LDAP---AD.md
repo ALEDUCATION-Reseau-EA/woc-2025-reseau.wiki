@@ -47,12 +47,10 @@ Nous pourrions dans un certain aspect mettre le groupe “Invitée” en univers
 
 # Script pour automatiser les OUs, groupes et utilisateurs
 ## Génération des unités d'organisation
-`
-$domainName = "votre_domaine.local"
+> $domainName = "votre_domaine.local"
 New-ADOrganizationalUnit -Name "Utilisateurs" -Path "DC=$domainName"
 New-ADOrganizationalUnit -Name "Groupes" -Path "DC=$domainName"
 Write-Host "Les unités d'organisation 'Utilisateurs' et 'Groupes' ont été créées avec succès."
-`
 
 # Démarche
 
