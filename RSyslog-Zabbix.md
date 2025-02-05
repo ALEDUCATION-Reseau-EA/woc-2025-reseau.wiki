@@ -288,34 +288,7 @@ Vérifiez si les logs sont collectés :
 tail -f /var/log/zabbix/zabbix_server.log
 ```
 
-
----
-
-### 🔶 Configuration de Zabbix pour récupérer les logs
-
-### 🔹 Ajouter des éléments de surveillance dans Zabbix
-1. Accédez à **Configuration** → **Hôtes** → **Rsyslog-Zabbix (10.1.3.50)**.
-2. Ajoutez un nouvel élément :
-   - **Nom** : Logs AD
-   - **Type** : Agent Zabbix (active)
-   - **Clé** : `log[/var/log/rsyslog/AD/*.log, error]`
-   - **Type de données** : Texte
-   - **Intervalle de mise à jour** : 10s
-3. Répétez pour Web, NTP, DB, Switchs, Firewall en changeant le chemin du fichier.
-
----
-
-## 1️⃣ Rendre Zabbix accessible via le Bastion
-
-Sur le Bastion (`10.1.10.2`), configurez un tunnel SSH :
-
-```bash
-ssh -L 8080:10.1.3.50:80 user@10.1.10.2
-```
-
-Depuis un navigateur, accédez à `http://localhost:8080/zabbix`.
-
----
+Maintenant tout les logs de rsyslog sont récupéré par zabbix, à vous de les monitoré comme vous le souhaitez.
 
 
 
