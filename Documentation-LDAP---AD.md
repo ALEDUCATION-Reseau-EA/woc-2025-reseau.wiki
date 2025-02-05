@@ -129,7 +129,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 ## Gestion des Accès par Rôle
 
 <details>
-  <summary><strong>1. IT</strong></summary>
+  <summary><strong>📌 1. IT</strong></summary>
   
   - Accès complet aux serveurs et aux équipements réseau
   - Gestion des comptes utilisateurs et des groupes dans Active Directory
@@ -140,7 +140,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>2. Administration</strong></summary>
+  <summary><strong>📌 2. Administration</strong></summary>
   
   - Accès en lecture aux fichiers et dossiers partagés de leur département
   - Accès aux applications internes de gestion
@@ -150,7 +150,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>3. Direction</strong></summary>
+  <summary><strong>📌 3. Direction</strong></summary>
   
   - Accès en lecture/écriture aux fichiers de l’entreprise
   - Accès sécurisé aux documents confidentiels et financiers
@@ -160,7 +160,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>4. Secrétariat</strong></summary>
+  <summary><strong>📌 4. Secrétariat</strong></summary>
   
   - Accès aux documents administratifs et aux fichiers de correspondance
   - Accès en lecture aux dossiers des départements pour la gestion des communications
@@ -170,7 +170,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>5. Formateur</strong></summary>
+  <summary><strong>📌 5. Formateur</strong></summary>
   
   - Accès aux bases de données nécessaires pour les formateurs
   - Accès en lecture aux fichiers de documentation
@@ -179,7 +179,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>6. Équipe Web</strong></summary>
+  <summary><strong>📌 6. Équipe Web</strong></summary>
   
   - Accès aux serveurs de développement et de production web
   - Accès aux bases de données nécessaires aux projets web
@@ -189,7 +189,7 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 </details>
 
 <details>
-  <summary><strong>7. Invités</strong></summary>
+  <summary><strong>📌 7. Invités</strong></summary>
   
   - Accès à un réseau Wi-Fi isolé (VLAN dédié)
   - Accès limité aux outils de communication internes (emails, messagerie)
