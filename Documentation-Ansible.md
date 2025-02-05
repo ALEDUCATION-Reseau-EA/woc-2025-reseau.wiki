@@ -161,17 +161,17 @@ curl http://10.1.1.10
 ---
 
 ## **9️⃣ Configuration des connexions SSH**
-### **1. Génération d'une paire de clés SSH**
+### **Génération d'une paire de clés SSH**
 
 Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
 ```bash
 ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_ansible
-
+```
 Cela générera deux fichiers :
-
+```
 ~/.ssh/id_rsa_ansible (clé privée)
 ~/.ssh/id_rsa_ansible.pub (clé publique)
-
+```
 ---
 
 
