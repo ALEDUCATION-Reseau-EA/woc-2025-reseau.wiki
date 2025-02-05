@@ -1,4 +1,12 @@
 # Serveur Proxy avec Squid
+Squid est un serveur proxy open-source largement utilisé pour optimiser l’accès au web, améliorer la sécurité et contrôler le trafic réseau. Il agit comme un intermédiaire entre les clients et les serveurs web, permettant de mettre en cache les requêtes HTTP, de filtrer le contenu et de gérer les connexions internet de manière efficace.
+
+Grâce à ses nombreuses fonctionnalités, Squid est couramment utilisé dans les entreprises, les établissements scolaires et les réseaux domestiques pour :
+
+- Réduire la bande passante en stockant localement des copies des ressources fréquemment demandées.
+- Appliquer des restrictions d’accès en fonction d’adresses IP, domaines.
+- Améliorer la sécurité en filtrant les requêtes malveillantes et en anonymisant les connexions.
+Cette documentation détaille le processus d’installation et de configuration d’un serveur proxy Squid
 
 ## 1. Installer une VM ubuntu
 
