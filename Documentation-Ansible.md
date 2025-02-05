@@ -163,7 +163,7 @@ roles/nginx/
 Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle directement le rôle.
 
 ### **Fichier `install_nginx.yml`**
-```
+```yaml
 - name: Déploiement de Nginx sur les serveurs
   hosts: vms
   become: yes
