@@ -126,6 +126,78 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 
 **administrateurs réseau** : ils ont  accès aux équipements réseaux routeurs, switchs , firewalls et une gestion des VLANs et VPS . 
 
+## Gestion des Accès par Rôle
+
+<details>
+  <summary><strong>1. IT</strong></summary>
+  
+  - Accès complet aux serveurs et aux équipements réseau
+  - Gestion des comptes utilisateurs et des groupes dans Active Directory
+  - Accès en lecture/écriture aux partages réseau et dossiers d’administration
+  - Accès aux stratégies de groupe (GPO) et gestion des permissions
+  - Accès distant aux machines pour le support technique
+  
+</details>
+
+<details>
+  <summary><strong>2. Administration</strong></summary>
+  
+  - Accès en lecture aux fichiers et dossiers partagés de leur département
+  - Accès aux applications internes de gestion
+  - Accès restreint aux imprimantes et ressources réseau
+  - Aucun accès aux configurations système ou réseau
+  
+</details>
+
+<details>
+  <summary><strong>3. Direction</strong></summary>
+  
+  - Accès en lecture/écriture aux fichiers de l’entreprise
+  - Accès sécurisé aux documents confidentiels et financiers
+  - Accès en lecture aux rapports générés par les équipes IT
+  - Aucun accès aux configurations système ou administratives
+  
+</details>
+
+<details>
+  <summary><strong>4. Secrétariat</strong></summary>
+  
+  - Accès aux documents administratifs et aux fichiers de correspondance
+  - Accès en lecture aux dossiers des départements pour la gestion des communications
+  - Accès aux imprimantes et aux ressources bureautiques
+  - Accès limité aux partages réseau
+  
+</details>
+
+<details>
+  <summary><strong>5. Formateur</strong></summary>
+  
+  - Accès aux bases de données nécessaires pour les formateurs
+  - Accès en lecture aux fichiers de documentation
+  - Aucun accès aux ressources réseau ou aux partages de fichiers
+  
+</details>
+
+<details>
+  <summary><strong>6. Équipe Web</strong></summary>
+  
+  - Accès aux serveurs de développement et de production web
+  - Accès aux bases de données nécessaires aux projets web
+  - Accès en lecture aux fichiers de documentation technique
+  - Aucun accès aux données sensibles des autres départements
+  
+</details>
+
+<details>
+  <summary><strong>7. Invités</strong></summary>
+  
+  - Accès à un réseau Wi-Fi isolé (VLAN dédié)
+  - Accès limité aux outils de communication internes (emails, messagerie)
+  - Aucun accès aux ressources réseau ou aux partages de fichiers
+  
+</details>
+
+
 # NTP
 
 [Wiki avec le setup du NTP](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#impl%C3%A9mentation-du-ntp-network-time-protocol)
