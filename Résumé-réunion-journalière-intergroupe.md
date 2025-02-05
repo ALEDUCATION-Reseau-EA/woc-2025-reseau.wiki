@@ -1,4 +1,4 @@
-# Résumé réunion journalière intergroupe
+# Résumé réunion journalière intergroupe (mardi 04/02/2024)
 ## Questions 
 
 -Quels services devons nous prioriser dans notre infrastructure ?
@@ -87,3 +87,6 @@ Nous avons ensuite discuté de l'accès entre nos deux infrastructures.
 - Cet accès doit être minimal afin d'éviter qu'une personne puisse supprimer des choses importantes ou même l'entièreté de nos infrastructures par inadvertance
 - Une idée proposée serait qu'une seule personne de chaque groupe ait accès à l'autre infrastructure pour limiter l'accès
 - Une idée proposée serait de faire des tunnels entre équipes pour la communication entre groupe sans avoir accès à la totalité de l'infrastructure pour l'autre groupe
+
+# Résumé réunion journalière intergroupe (mardi 05/02/2024)
+## Questions 
