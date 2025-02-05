@@ -1,34 +1,47 @@
-**Prérequis**
-Connaitre les adresses IP des VMs a configurer
+# **Documentation Ansible pour une Infrastructure Proxmox**
 
-""Config pour exporter les OUTPUTS Terraform dans un fichier JSON""
-```
+## **1️⃣ Prérequis**
+- Connaitre les **adresses IP des VMs** à configurer.
+- Avoir **Terraform installé** et configuré pour générer les VMs.
+- Avoir une **machine de contrôle** (sous Linux) avec Ansible installé.
+
+---
+
+## **2️⃣ Exporter les OUTPUTS de Terraform**
+
+### **Définir l’output Terraform**
+Ajoute cette sortie dans ton fichier `main.tf` :
+
+```hcl
 output "vm_ip_list" {
   value = [
     for vm in proxmox_vm_qemu.my_vms : vm.ip_address
   ]
 }
 ```
-""Commande pour exporter les OUTPUTS Terraform dans un fichier JSON""
-```
+
+### **Exporter les OUTPUTS en JSON**
+```bash
 terraform output -json > terraform_outputs.json
 ```
 
-**Configuration de l'environnement Ansible**
-""Installation d'Ansible sur une machine de contrôle""
-```
+---
+
+## **3️⃣ Installation d’Ansible**
+Sur la machine de contrôle :
+```bash
 sudo apt update
-sudo apt install ansible
-
+sudo apt install ansible -y
 ```
 
-**Créer un inventaire**
-Dans le PATH 
-```
-/etc/ansible/hosts
-```
-L'exemple de fichier suivant décrit un inventaire pour une infrastructure Proxmox avec 4 serveurs physiques ou chaque serveur physique héberge plusieurs VMs
-```
+---
+
+## **4️⃣ Création de l’inventaire**
+
+### **Fichier d’inventaire (`/etc/ansible/hosts`)**
+Dans un environnement Proxmox avec **4 serveurs physiques** et plusieurs VMs par serveur :
+
+```ini
 [physical1]
 vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu
 vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu
@@ -52,55 +65,125 @@ physical2
 physical3
 physical4
 
-# Variables globales : ici, on définit par exemple le chemin vers la clé SSH privée
+# Variables globales : définit le chemin de la clé SSH privée
 [all:vars]
 ansible_ssh_private_key_file=/home/youruser/.ssh/id_rsa
+```
 
-```
-A ce moment, il peut s'averer utile de tester la connectivité 
-```
+### **Tester la connectivité des VMs**
+```bash
 ansible all -m ping
 ```
 
-**Créer un playbook**
-L'exemple de fichier suivant installe un serveur Ngnix
-"install_nginx.yml":
+---
+
+## **5️⃣ Organisation avec un rôle Ansible**
+Plutôt que d’écrire un playbook unique, **utilisons un rôle**.
+
+### **Création du rôle**
+```bash
+ansible-galaxy init roles/nginx
 ```
-- name: Installer Nginx sur les serveurs DMZ
+
+### **Structure du rôle**
+```
+roles/nginx/
+│── tasks/
+│   ├── main.yml  # Tâches principales
+│── handlers/
+│   ├── main.yml  # Actions déclenchées après certaines tâches
+│── vars/
+│   ├── main.yml  # Variables spécifiques au rôle
+│── defaults/
+│   ├── main.yml  # Variables par défaut
+│── meta/
+│   ├── main.yml  # Métadonnées du rôle
+│── README.md     # Documentation du rôle
+```
+
+---
+
+## **6️⃣ Implémentation du rôle**
+
+### **📌 `tasks/main.yml`**
+```yaml
+---
+- name: Mettre à jour les paquets
+  apt:
+    update_cache: yes
+
+- name: Installer Nginx
+  apt:
+    name: nginx
+    state: present
+
+- name: Démarrer et activer Nginx
+  service:
+    name: nginx
+    state: started
+    enabled: yes
+```
+
+### **📌 `handlers/main.yml`**
+```yaml
+---
+- name: Redémarrer Nginx
+  service:
+    name: nginx
+    state: restarted
+```
+
+---
+
+## **7️⃣ Création du Playbook**
+Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle directement le rôle.
+
+### **Fichier `install_nginx.yml`**
+```yaml
+---
+- name: Déploiement de Nginx sur les serveurs DMZ
   hosts: dmz
   become: yes
-  tasks:
-    - name: Mettre à jour les paquets
-      apt:
-        update_cache: yes
-        
-    - name: Installer Nginx
-      apt:
-        name: nginx
-        state: present
-        
-    - name: Démarrer et activer Nginx
-      service:
-        name: nginx
-        state: started
-        enabled: yes
-
+  roles:
+    - nginx
 ```
 
-**Lancement des playbooks**
-```
+---
+
+## **8️⃣ Exécution du Playbook**
+Lancer le déploiement avec :
+```bash
 ansible-playbook -i inventory install_nginx.yml
 ```
 
-On peut tester le déploiement :
-```
+### **Tester le déploiement**
+```bash
 curl http://10.1.1.10
 ```
 
-------------------------------------------------------------
-**Configurer les connections SSH**
+---
 
-**Test**
+## **9️⃣ Configuration des connexions SSH**
+Si tes VMs ne permettent pas une connexion SSH par défaut :
+1. Vérifie que le service SSH est actif sur chaque VM :
+   ```bash
+   systemctl status ssh
+   ```
+2. Active le service SSH si nécessaire :
+   ```bash
+   sudo systemctl enable --now ssh
+   ```
+3. Ajoute ta clé SSH sur chaque VM :
+   ```bash
+   ssh-copy-id ubuntu@192.168.10.101
+   ```
 
-**Execution**
+---
+
+## **📌 Résumé des améliorations**
+✅ **Utilisation d’un rôle** pour modulariser la configuration.  
+✅ **Inventaire structuré** pour gérer les VMs de manière efficace.  
+✅ **Déploiement automatisé et reproductible** avec Ansible.  
+
+Tu es maintenant prêt à gérer ton infra Ansible sur Proxmox ! 🚀
 
