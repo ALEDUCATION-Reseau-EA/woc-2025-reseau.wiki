@@ -126,6 +126,8 @@ Le staff informatique doit avoir un niveau d'accès suffisant pour effectuer son
 
 **administrateurs réseau** : ils ont  accès aux équipements réseaux routeurs, switchs , firewalls et une gestion des VLANs et VPS . 
 
+[Delegate control in AD step by step](https://activedirectorypro.com/delegate-control-in-active-directory/)
+
 ## Gestion des Accès par Rôle
 
 <details>
