@@ -97,7 +97,7 @@ ansible_ssh_common_args='-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/
 
 ### **Tester la connectivité des VMs**
 ```bash
-ansible all -m ping
+ansible all -m ping -i inventory.ini
 ```
 
 ---
