@@ -160,6 +160,7 @@ mysql -u root -p
 ```
 
 Puis exécutez :
+Attention choisissez un bon password
 
 ```sql
 CREATE DATABASE zabbix CHARACTER SET utf8 COLLATE utf8_bin;
