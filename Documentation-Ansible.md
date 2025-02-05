@@ -180,10 +180,5 @@ Si tes VMs ne permettent pas une connexion SSH par défaut :
 
 ---
 
-## **📌 Résumé des améliorations**
-✅ **Utilisation d’un rôle** pour modulariser la configuration.  
-✅ **Inventaire structuré** pour gérer les VMs de manière efficace.  
-✅ **Déploiement automatisé et reproductible** avec Ansible.  
 
-Tu es maintenant prêt à gérer ton infra Ansible sur Proxmox ! 🚀
 
