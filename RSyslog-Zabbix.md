@@ -192,7 +192,7 @@ sudo nano /etc/zabbix/zabbix_server.conf
 
 Ajoutez :
 
-```bash
+```ini
 DBPassword=password
 ```
 
