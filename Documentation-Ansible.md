@@ -176,7 +176,7 @@ Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle dire
 ## **9️⃣ Exécution du Playbook**
 Lancer le déploiement avec :
 ```bash
-ansible-playbook -i inventory install_nginx.yml
+ansible-playbook -i inventory.ini install_nginx.yml
 ```
 
 ### **Tester le déploiement**
