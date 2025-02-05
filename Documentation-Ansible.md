@@ -161,9 +161,7 @@ curl http://10.1.1.10
 ---
 
 ## **9️⃣ Configuration des connexions SSH**
-# **Automatisation Ansible : Configuration SSH et Exécution des Playbooks**
-
-# **1. Génération d'une paire de clés SSH**
+### **1. Génération d'une paire de clés SSH**
 
 Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
 ```bash
