@@ -1,4 +1,7 @@
 **Prérequis**
+Connaitre les adresses IP des VMs a configurer
+
+""Commande pour exporter les OUTPUTS Terraform dans un fichier JSON""
 
 **Créer un inventaire**
 ```
