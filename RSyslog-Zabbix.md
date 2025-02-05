@@ -163,10 +163,10 @@ Puis exécutez :
 Attention choisissez un bon password
 
 ```sql
-CREATE DATABASE zabbix CHARACTER SET utf8 COLLATE utf8_bin;
-CREATE USER 'zabbix'@'localhost' IDENTIFIED BY 'password';
-GRANT ALL PRIVILEGES ON zabbix.* TO 'zabbix'@'localhost';
-FLUSH PRIVILEGES;
+create database zabbix character set utf8mb4 collate utf8mb4_bin;
+create user zabbix@localhost identified by 'password';
+grant all privileges on zabbix.* to zabbix@localhost;
+set global log_bin_trust_function_creators = 1;
 EXIT;
 ```
 
@@ -184,6 +184,11 @@ EXIT;
 ```bash
 zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -u zabbix -p zabbix
 ```
+```bash
+mysql -uroot -p
+set global log_bin_trust_function_creators = 0;
+quit;
+```
 
 Modifiez la configuration de Zabbix Server :
 
@@ -191,10 +196,22 @@ Modifiez la configuration de Zabbix Server :
 sudo nano /etc/zabbix/zabbix_server.conf
 ```
 
-Ajoutez :
+Si une des ligne n'existe pas encore ajoutez :
 
 ```ini
+DBUser=zabbix
 DBPassword=password
+```
+obligatoire remmettre le même mot de passe et si
+
+```ini
+mysql -uroot -p
+SET PASSWORD FOR 'zabbix'@'localhost' = PASSWORD('même_mot_de_passe')
+```
+relancé le systèùe et voir si cela fonctionne bien
+```ini
+sudo systemctl restart zabbix-server
+tail -f /var/log/zabbix/zabbix_server.log
 ```
 
 ### 5️⃣  Configurer Apache pour Zabbix
@@ -208,9 +225,11 @@ sudo a2enmod rewrite
 sudo a2enmod headers
 ```
 
+```bash
 sudo apachectl configtest # pour vérifié si la conf est correcte
 sudo systemctl restart apache2 # redémarré apache
 sudo systemctl enable apache2
+```
 
 Redémarrez les services :
 
