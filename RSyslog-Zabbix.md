@@ -185,7 +185,7 @@ EXIT;
 zcat /usr/share/doc/zabbix-server-mysql/create.sql.gz | mysql -u zabbix -p zabbix
 ```
 ```bash
-mysql -uroot -p
+mysql -root -p
 set global log_bin_trust_function_creators = 0;
 quit;
 ```
