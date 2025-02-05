@@ -50,8 +50,8 @@ Copier la clé publique dans le fichier authorized_keys du serveur distant pour 
 ```
 ssh-copy-id -i ~/.ssh/id_rsa.pub user@hostname
 ```
-> user -> nom d'utilisateur de l'hôte distant 
-> hostname -> adresse IP ou nom d'hôte du serveur distant
+> - user -> nom d'utilisateur de l'hôte distant 
+> - hostname -> adresse IP ou nom d'hôte du serveur distant
 
 Si la commande ssh-copy-id n'est pas disponible, voici comment copier manuellement la clé publique en se connectant au serveur distant et en ajoutant la clé à ~/.ssh/authorized_keys :
 ```
