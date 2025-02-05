@@ -76,6 +76,7 @@ Veeam Backup & Replication
 ### Actions:  
 Installez Veeam sur un serveur dédié.  
 Ajoutez un stockage de sauvegarde.  
+https://www.youtube.com/watch?v=SJToGVu6esc
 
 ## Sauvegarde des postes clients  
 ### Solution:  
