@@ -1,3 +1,7 @@
+Assurez-vous d’avoir :
+
+✔ Un serveur Windows Server 2022
+
 # Schéma de L'AD
 
 ![image](https://github.com/user-attachments/assets/5c2412bd-7d55-443f-80dd-a15d9fe72176)
@@ -43,7 +47,7 @@ Nous pourrions dans un certain aspect mettre le groupe “Invitée” en univers
 
 # Démarche
 
-[Wiki sur le setup d'une AD sur un windows server 2022](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#cr%C3%A9ation-des-diff%C3%A9rentes-parties-de-active-directory)
+[Wiki sur le setup de l'AD sur un windows server 2022](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#cr%C3%A9ation-des-diff%C3%A9rentes-parties-de-active-directory)
 
 Nous allons maintenant nous occuper de créer les différents intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système.                     
 Nous aurons donc comme OUs :
@@ -78,6 +82,20 @@ La dernière démarche est de vous rendre dans le ADUC du serveur AD et sélecti
 [Wiki montrant un partage de folders pour un département](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-File-sharing)
 
 **_La direction doit avoir accès à tous les dossiers partagés._**
+
+## Implémentation des stratégies de groupe (GPO)
+
+Les Group Policy Objects (GPO) permettent d’imposer des règles de sécurité et configurations réseau aux utilisateurs et machines.
+
+🔹 Exemple de GPO : Imposer un mot de passe fort                             
+1️⃣ Ouvrir Group Policy Management                                                
+2️⃣ Aller dans Default Domain Policy                                              
+3️⃣ Modifier les paramètres sous Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Password Policy                                         
+4️⃣ Activer les paramètres suivants :                                                 
+
+Minimum password length : 12 caractères                                                 
+Password complexity : Activé                                                             
+Account lockout threshold : 5 tentatives                 
 
 ## Justification des droits accordés aux membres du staff informatique
 
