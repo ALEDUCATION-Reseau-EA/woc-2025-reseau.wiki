@@ -51,9 +51,24 @@ Nous pourrions dans un certain aspect mettre le groupe “Invitée” en univers
 
 Nous allons maintenant nous occuper de créer les différents intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système.                     
 Nous aurons donc comme OUs :
-* utilisateurs 
-* groupes 
-* ordinateurs
+🔹 Utilisateur (User) : Représente un compte utilisateur avec un login/mot de passe.
+🔹 Groupe (Group) : Contient plusieurs utilisateurs pour gérer les permissions.
+🔹 Ordinateur (Computer) : Correspond aux postes clients et serveurs du réseau.
+
+```
+aleducation.be 
+├── Utilisateurs
+│   ├── IT
+│   ├── Administration
+│   ├── Direction
+│   ├── Secrétariat
+│   ├── Formateur
+│   ├── Équipe Web
+│   ├── Invitée
+├── Ordinateurs
+│   ├── PC Bureau
+│   ├── Serveurs
+```
 
 Création des départements dans l’OU groupes (IT, Administration, Direction, Secrétariat, Formateur, Équipe Web, Invitée).
 
