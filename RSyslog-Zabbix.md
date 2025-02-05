@@ -136,34 +136,6 @@ ls /var/log/rsyslog/hostname_de_la_machine/
 
 ---
 
-## 4️⃣ Configuration de Zabbix pour récupérer les logs
-
-### 🔹 Ajouter des éléments de surveillance dans Zabbix
-1. Accédez à **Configuration** → **Hôtes** → **Rsyslog-Zabbix (10.1.3.50)**.
-2. Ajoutez un nouvel élément :
-   - **Nom** : Logs AD
-   - **Type** : Agent Zabbix (active)
-   - **Clé** : `log[/var/log/rsyslog/AD/*.log, error]`
-   - **Type de données** : Texte
-   - **Intervalle de mise à jour** : 10s
-3. Répétez pour Web, NTP, DB, Switchs, Firewall en changeant le chemin du fichier.
-
----
-
-## 5️⃣ Rendre Zabbix accessible via le Bastion
-
-Sur le Bastion (`10.1.10.2`), configurez un tunnel SSH :
-
-```bash
-ssh -L 8080:10.1.3.50:80 user@10.1.10.2
-```
-
-Depuis un navigateur, accédez à `http://localhost:8080/zabbix`.
-
-📌 **Alternative** : Configurer un proxy Nginx sur le Bastion pour rediriger vers Zabbix.
-
----
-
 ## 📉 Installation et configuration de Zabbix sur le serveur Rsyslog (10.1.3.50)
 
 ### 1️⃣ Pré-requis
@@ -202,7 +174,7 @@ EXIT;
 ```bash
  wget https://repo.zabbix.com/zabbix/7.2/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_7.2+ubuntu24.04_all.deb
  dpkg -i zabbix-release_latest_7.2+ubuntu24.04_all.deb
- apt updat
+ apt update
  apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-age
 ```
 
@@ -220,33 +192,30 @@ sudo nano /etc/zabbix/zabbix_server.conf
 
 Ajoutez :
 
-```ini
-DBHost=localhost
-DBName=zabbix
-DBUser=zabbix
+```bash
 DBPassword=password
 ```
 
-### 5️⃣ Configurer Apache/Nginx pour Zabbix
+### 5️⃣  Configurer Apache pour Zabbix
+
+vérifié que apache2 fonctionne apache2 avec les bon module
 
 ```bash
-sudo nano /etc/zabbix/nginx.conf
+php -v # pour voir la version de php
+sudo a2enmod php7.4  # Remplacez 7.4 par votre version de PHP si différente
+sudo a2enmod rewrite
+sudo a2enmod headers
 ```
 
-Modifiez :
-
-```nginx
-server {
-    listen 80;
-    server_name 10.1.3.50;  # Adresse du serveur Zabbix
-}
-```
+sudo apachectl configtest # pour vérifié si la conf est correcte
+sudo systemctl restart apache2 # redémarré apache
+sudo systemctl enable apache2
 
 Redémarrez les services :
 
 ```bash
-sudo systemctl restart zabbix-server zabbix-agent nginx
-sudo systemctl enable zabbix-server zabbix-agent nginx
+sudo systemctl restart zabbix-server zabbix-agent apache2
+sudo systemctl enable zabbix-server zabbix-agent apache2
 ```
 
 ### 6️⃣ Configurer Zabbix Agent pour collecter les logs
@@ -255,7 +224,7 @@ sudo systemctl enable zabbix-server zabbix-agent nginx
 sudo nano /etc/zabbix/zabbix_agentd.conf
 ```
 
-Ajoutez :
+Modifier ou Ajoutez :
 
 ```ini
 LogFile=/var/log/zabbix/zabbix_agentd.log
@@ -298,5 +267,35 @@ Vérifiez si les logs sont collectés :
 ```bash
 tail -f /var/log/zabbix/zabbix_server.log
 ```
+
+
+---
+
+### 🔶 Configuration de Zabbix pour récupérer les logs
+
+### 🔹 Ajouter des éléments de surveillance dans Zabbix
+1. Accédez à **Configuration** → **Hôtes** → **Rsyslog-Zabbix (10.1.3.50)**.
+2. Ajoutez un nouvel élément :
+   - **Nom** : Logs AD
+   - **Type** : Agent Zabbix (active)
+   - **Clé** : `log[/var/log/rsyslog/AD/*.log, error]`
+   - **Type de données** : Texte
+   - **Intervalle de mise à jour** : 10s
+3. Répétez pour Web, NTP, DB, Switchs, Firewall en changeant le chemin du fichier.
+
+---
+
+## 1️⃣ Rendre Zabbix accessible via le Bastion
+
+Sur le Bastion (`10.1.10.2`), configurez un tunnel SSH :
+
+```bash
+ssh -L 8080:10.1.3.50:80 user@10.1.10.2
+```
+
+Depuis un navigateur, accédez à `http://localhost:8080/zabbix`.
+
+---
+
 
 
