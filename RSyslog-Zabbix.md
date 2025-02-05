@@ -262,15 +262,15 @@ sudo systemctl restart zabbix-agent
 
 Accédez à `http://10.1.3.50/zabbix` depuis un navigateur.
 
+![image](https://github.com/user-attachments/assets/52ecb051-3599-4410-98f0-cbc7f6239a83)
+![image](https://github.com/user-attachments/assets/0fbaf439-5403-4aee-9cc3-431f82788881)
+![image](https://github.com/user-attachments/assets/e9c4be7d-102a-448f-bda2-f7d9aa937adf)
+
 Connexion :
 - **User** : Admin
 - **Password** : zabbix
 
 ### 9️⃣ Rendre Zabbix accessible via le Bastion
-
-```bash
-ssh -L 8080:10.1.3.50:80 user@10.1.10.2
-```
 
 ---
 
