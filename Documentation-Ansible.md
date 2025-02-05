@@ -34,6 +34,22 @@ sudo apt install ansible -y
 
 ---
 
+## **9️⃣ Configuration des connexions SSH**
+### **Génération d'une paire de clés SSH**
+
+Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
+```bash
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_ansible
+```
+Cela générera deux fichiers :
+```
+~/.ssh/id_rsa_ansible (clé privée)
+~/.ssh/id_rsa_ansible.pub (clé publique)
+```
+Copier la clé publique dans le fichier authorized_keys du serveur distant pour autoriser l’accès SSH :
+
+---
+
 ## **4️⃣ Création de l’inventaire**
 
 ### **Fichier d’inventaire (`/etc/ansible/hosts`)**
@@ -177,22 +193,6 @@ On rend ensuite le script exécutable
 ```
 chmod +x run_playbooks.sh
 ```
-
----
-
-## **9️⃣ Configuration des connexions SSH**
-### **Génération d'une paire de clés SSH**
-
-Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
-```bash
-ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_ansible
-```
-Cela générera deux fichiers :
-```
-~/.ssh/id_rsa_ansible (clé privée)
-~/.ssh/id_rsa_ansible.pub (clé publique)
-```
-
 
 ---
 
