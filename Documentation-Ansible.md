@@ -87,6 +87,17 @@ L'exemple de fichier suivant installe un serveur Ngnix
 
 ```
 
+**Lancement des playbooks**
+```
+ansible-playbook -i inventory install_nginx.yml
+```
+
+On peut tester le déploiement :
+```
+curl http://10.1.1.10
+```
+
+------------------------------------------------------------
 **Configurer les connections SSH**
 
 **Test**
