@@ -8,7 +8,7 @@
 ## **2️⃣ Exporter les OUTPUTS de Terraform**
 
 ### **Définir l’output Terraform**
-Ajoute cette sortie dans ton fichier `main.tf` :
+Ajoute cette sortie dans un fichier `main.tf` :
 
 ```hcl
 output "vm_ip_list" {
@@ -76,9 +76,8 @@ ansible all -m ping
 ---
 
 ## **5️⃣ Organisation avec un rôle Ansible**
-Plutôt que d’écrire un playbook unique, **utilisons un rôle**.
 
-### **Création du rôle**
+### **Création d'un rôle**
 ```bash
 ansible-galaxy init roles/nginx
 ```
@@ -133,7 +132,7 @@ roles/nginx/
 
 ---
 
-## **7️⃣ Création du Playbook**
+## **7️⃣ Création d'un Playbook**
 Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle directement le rôle.
 
 ### **Fichier `install_nginx.yml`**
