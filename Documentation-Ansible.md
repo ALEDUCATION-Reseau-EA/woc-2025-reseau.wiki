@@ -34,7 +34,7 @@ sudo apt install ansible -y
 
 ---
 
-## **9️⃣ Configuration des connexions SSH**
+## **4️⃣ Configuration des connexions SSH**
 ### **Génération d'une paire de clés SSH**
 
 Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
@@ -50,7 +50,7 @@ Copier la clé publique dans le fichier authorized_keys du serveur distant pour 
 
 ---
 
-## **4️⃣ Création de l’inventaire**
+## **5️⃣ Création de l’inventaire**
 
 ### **Fichier d’inventaire (`/etc/ansible/hosts`)**
 Dans un environnement Proxmox avec **4 serveurs physiques** et plusieurs VMs par serveur :
@@ -91,7 +91,7 @@ ansible all -m ping
 
 ---
 
-## **5️⃣ Organisation avec un rôle Ansible**
+## **6️⃣ Organisation avec un rôle Ansible**
 
 ### **Création d'un rôle**
 ```bash
@@ -116,7 +116,7 @@ roles/nginx/
 
 ---
 
-## **6️⃣ Implémentation du rôle**
+## **7️⃣ Implémentation du rôle**
 
 ### **📌 `tasks/main.yml`**
 ```yaml
@@ -148,7 +148,7 @@ roles/nginx/
 
 ---
 
-## **7️⃣ Création d'un Playbook**
+## **8️⃣ Création d'un Playbook**
 Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle directement le rôle.
 
 ### **Fichier `install_nginx.yml`**
@@ -163,7 +163,7 @@ Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle dire
 
 ---
 
-## **8️⃣ Exécution du Playbook**
+## **9️⃣ Exécution du Playbook**
 Lancer le déploiement avec :
 ```bash
 ansible-playbook -i inventory install_nginx.yml
