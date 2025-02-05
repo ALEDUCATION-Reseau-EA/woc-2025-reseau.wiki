@@ -15,6 +15,7 @@
 - [Documentation WireGuard](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Wiregard-documentation)  
 - [Documentation Antivirus et sauvegarde](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Antivirus-et-sauvegarde)
 - [Documentation Proxy](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
+- [Documentation LDAP / AD](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-LDAP---AD)
 
 ## 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
