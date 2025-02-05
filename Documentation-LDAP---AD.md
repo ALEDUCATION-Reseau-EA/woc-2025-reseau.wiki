@@ -55,7 +55,7 @@ Write-Host "Les unités d'organisation 'Utilisateurs' et 'Groupes' ont été cr�
 ```
 
 ## Génération des groupes
-```
+```powershell
 $domainName = "votre_domaine.local"
 New-ADGroup -Name "IT" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
 New-ADGroup -Name "Administration" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
