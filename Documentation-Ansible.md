@@ -161,19 +161,7 @@ curl http://10.1.1.10
 ---
 
 ## **9️⃣ Configuration des connexions SSH**
-Si tes VMs ne permettent pas une connexion SSH par défaut :
-1. Vérifie que le service SSH est actif sur chaque VM :
-   ```bash
-   systemctl status ssh
-   ```
-2. Active le service SSH si nécessaire :
-   ```bash
-   sudo systemctl enable --now ssh
-   ```
-3. Ajoute ta clé SSH sur chaque VM :
-   ```bash
-   ssh-copy-id ubuntu@192.168.10.101
-   ```
+
 
 ---
 
