@@ -75,7 +75,7 @@ La dernière démarche est de vous rendre dans le ADUC du serveur AD et sélecti
 
 ## File sharing pour chaque départements
 
-[Wiki montrant un partage de folders pour un départements](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-File-sharing)
+[Wiki montrant un partage de folders pour un département](https://github.com/jclaerhout/Admin-des-reseaux/wiki/1.-File-sharing)
 
 **_La direction doit avoir accès à tous les dossiers partagés._**
 
