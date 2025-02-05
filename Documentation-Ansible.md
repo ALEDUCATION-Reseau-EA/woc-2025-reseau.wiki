@@ -1,7 +1,7 @@
 ## **1️⃣ Prérequis**
 - Connaitre les **adresses IP des VMs** à configurer.
 - Avoir **Terraform installé** et configuré pour générer les VMs.
-- Avoir une **machine de contrôle** (sous Linux) avec Ansible installé.
+- Avoir une **machine de contrôle** avec Ansible installé.
 
 ---
 
