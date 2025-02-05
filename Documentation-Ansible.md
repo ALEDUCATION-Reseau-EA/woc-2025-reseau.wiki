@@ -127,8 +127,7 @@ roles/
     ├── defaults/         # Variables par défaut du rôle
     │   └── main.yml      
     ├── meta/             # Métadonnées (dépendances du rôle)
-    │   └── main.yml      
-    └── tasks/main.yml
+        └── main.yml      
 ```
 > - Exemple : roles/nginx/templates/nginx.conf.j2
 ```
