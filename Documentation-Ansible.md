@@ -57,7 +57,7 @@ Si la commande ssh-copy-id n'est pas disponible, voici comment copier manuelleme
 ```
 cat ~/.ssh/id_rsa.pub | ssh user@hostname 'cat >> ~/.ssh/authorized_keys'
 ```
-Tester la connexion ssh, ça doit fonctionner sans devoir taper de mod de passe.
+Tester la connexion ssh, ça doit fonctionner sans devoir taper de mot de passe.
 ```
 ssh user@hostname
 ```
