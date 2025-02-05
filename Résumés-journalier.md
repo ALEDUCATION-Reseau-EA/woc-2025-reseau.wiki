@@ -135,4 +135,26 @@ L'installation de proxmox est terminé sur tous les serveurs et les serveurs com
 Le document détaille les éléments clés à mettre en place en termes de sécurité.  
 [DOC](https://docs.google.com/document/d/1LUWWmMQZRu7fI18SZiZVBjFFddDoobb7gBngOE11MW4/edit?usp=sharing)  
 
+</details>  
+
+<details>
+<summary>Jour 3</summary>  
+
+### 📌 1. Documentation Ansible  
+Documentation d'Ansible qui sert à la gestion de la configuration qui automatise le stockage, les serveurs et la mise en réseau.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Ansible)  
+
+### 📌 2. Choix du système de log  
+Choix entre les différents système de logs qu'on peut mettre en place qui prend en charge la possibilité de faire des recherches précise à travers nos logs.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)  
+
+### 📌 3. Configuration PfSense  
+Configurer le PfSense sur serverTwo qui doit :
+
+* Appliquer les règles de pare-feu  
+* Permettre à tous les proxmox d'accèder au réseaux externe  
+
+### 📌 4. Documentation proxy  
+Squid est un serveur proxy open-source largement utilisé pour optimiser l’accès au web, améliorer la sécurité et contrôler le trafic réseau. Il agit comme un intermédiaire entre les clients et les serveurs web, permettant de mettre en cache les requêtes HTTP, de filtrer le contenu et de gérer les connexions internet de manière efficace.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
 </details>
