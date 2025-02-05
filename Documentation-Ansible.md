@@ -157,6 +157,26 @@ ansible-playbook -i inventory install_nginx.yml
 ```bash
 curl http://10.1.1.10
 ```
+### **Automatisation des Playbooks**
+Exemple de script Bash "run_playbook.sh"
+```
+#!/bin/bash
+
+echo "Exécution des playbooks Ansible..."
+
+# Mise à jour des paquets et installation de services sur les VMs DMZ
+ansible-playbook -i inventory.ini update_and_install.yml
+
+# Configuration des paramètres réseau sur les VMs internes
+ansible-playbook -i inventory.ini network_config.yml
+
+echo "Tous les playbooks ont été exécutés avec succès."
+```
+
+On rend ensuite le script exécutable
+```
+chmod +x run_playbooks.sh
+```
 
 ---
 
@@ -172,6 +192,8 @@ Cela générera deux fichiers :
 ~/.ssh/id_rsa_ansible (clé privée)
 ~/.ssh/id_rsa_ansible.pub (clé publique)
 ```
+
+
 ---
 
 
