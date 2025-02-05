@@ -10,6 +10,7 @@
 
 ### 2. 🌐 Infrastructure et Réseau
 - [Topologie Réseau](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Topologie-R%C3%A9seau)
+- [Plan d'action sécurité](https://docs.google.com/document/d/1LUWWmMQZRu7fI18SZiZVBjFFddDoobb7gBngOE11MW4/edit?usp=sharing)
 - [Documentation IaC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-IaC)
 - [Documentation Terraform](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Terraform)
 - [Documentation Ansible](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Ansible)
@@ -18,6 +19,7 @@
 - [Documentation Antivirus et sauvegarde](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Antivirus-et-sauvegarde)
 - [Documentation Proxy](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
 - [Documentation LDAP / AD](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-LDAP---AD)
+- [Documentation Firewall](https://docs.google.com/document/d/1Dy07LXcHaFxW2gc4TCmjbGwFpwQnjUGs8Kv-km9y-qk/edit?usp=sharing)
 
 ### 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
