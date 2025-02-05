@@ -1,4 +1,4 @@
-# Documentation pour la réunion journalière intergroupe (04/02/2024)
+# Documentation pour la réunion intergroupe (04/02/2024)
 ## Questions 
 
 -Quels services devons nous prioriser dans notre infrastructure ?
@@ -6,8 +6,6 @@
 -Comment allons nous répartir la charge entre les différents serveurs ?
 
 -Comment arranger la connectivité avec l'autre entreprise ? 
-
--Comment arranger l'AD pour les deux groupes ?
 
 -Quel rôle attribuer à chaque serveur ?
 
@@ -74,7 +72,7 @@ Solution possible
 - Forêt Unique avec Plusieurs Domaines
 - Forêts Séparées avec une Relation d’Approbation (Trust)
 
-# Résumé de la réunion intergroupe 04.02
+## Résumé de la réunion intergroupe 04.02
 ### L'infrastructure de l'autre groupe
 Dans un premier temps, nous avons discuté afin de prendre connaissance de l'infrastructure et pouvoir voir ce que l'autre groupe avait fait de différents de ce que nous avions fait. 
 - Plusieurs tunnels, 1 par équipe permettant que les équipes aient accès à ce dont ils ont besoins 
@@ -88,5 +86,17 @@ Nous avons ensuite discuté de l'accès entre nos deux infrastructures.
 - Une idée proposée serait qu'une seule personne de chaque groupe ait accès à l'autre infrastructure pour limiter l'accès
 - Une idée proposée serait de faire des tunnels entre équipes pour la communication entre groupe sans avoir accès à la totalité de l'infrastructure pour l'autre groupe
 
-# Documentation pour la réunion journalière intergroupe (05/02/2024)
+# Documentation pour la réunion intergroupe (05/02/2024)
 ## Questions 
+
+-Comment arranger l'AD pour les deux groupes ?
+
+-Quel est le nom complet de votre forêt/domaine ?
+
+-Combien de contrôleurs de domaine (DC) avez-vous ? Et où sont-ils situés ?
+
+-Quels types de ressources seront partagées entre les deux forêts ?
+
+-Quels utilisateurs ou groupes de votre forêt doivent accéder à nos ressources ?
+
+
