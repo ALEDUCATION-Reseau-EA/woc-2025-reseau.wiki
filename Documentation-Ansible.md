@@ -47,6 +47,10 @@ Cela générera deux fichiers :
 ~/.ssh/id_rsa_ansible.pub (clé publique)
 ```
 Copier la clé publique dans le fichier authorized_keys du serveur distant pour autoriser l’accès SSH :
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub user@hostname
+```
+Remplacer user par le nom d'utilisateur de l'hôte distant et hostname par l'adresse IP ou le nom d'hôte du serveur distant.
 
 ---
 
