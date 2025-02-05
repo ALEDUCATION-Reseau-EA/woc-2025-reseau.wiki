@@ -1,5 +1,3 @@
-# **Documentation Ansible pour une Infrastructure Proxmox**
-
 ## **1️⃣ Prérequis**
 - Connaitre les **adresses IP des VMs** à configurer.
 - Avoir **Terraform installé** et configuré pour générer les VMs.
