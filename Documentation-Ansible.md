@@ -70,20 +70,20 @@ Dans un environnement Proxmox avec **4 serveurs physiques** et plusieurs VMs par
 
 ```
 [physical1]
-vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
-vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm1
+vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm2
 
 [physical2]
-vm1_physical2 ansible_host=192.168.10.201 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
-vm2_physical2 ansible_host=192.168.10.202 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm1_physical2 ansible_host=192.168.10.201 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm3
+vm2_physical2 ansible_host=192.168.10.202 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm4
 
 [physical3]
-vm1_physical3 ansible_host=192.168.10.301 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
-vm2_physical3 ansible_host=192.168.10.302 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm1_physical3 ansible_host=192.168.10.301 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm5
+vm2_physical3 ansible_host=192.168.10.302 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm6
 
 [physical4]
-vm1_physical4 ansible_host=192.168.10.401 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
-vm2_physical4 ansible_host=192.168.10.402 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm1_physical4 ansible_host=192.168.10.401 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm7
+vm2_physical4 ansible_host=192.168.10.402 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_vm8
 
 [vms:children]
 physical1
