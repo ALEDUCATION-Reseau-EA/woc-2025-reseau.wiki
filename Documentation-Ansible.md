@@ -52,6 +52,11 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub user@hostname
 ```
 Remplacer user par le nom d'utilisateur de l'hôte distant et hostname par l'adresse IP ou le nom d'hôte du serveur distant.
 
+Si la commande ssh-copy-id n'est pas disponible, vous pouvez copier manuellement la clé publique en vous connectant au serveur distant et en ajoutant la clé à ~/.ssh/authorized_keys :
+```
+cat ~/.ssh/id_rsa.pub | ssh user@hostname 'cat >> ~/.ssh/authorized_keys'
+```
+
 ---
 
 ## **5️⃣ Création de l’inventaire**
