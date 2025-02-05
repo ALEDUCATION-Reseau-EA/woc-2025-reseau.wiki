@@ -1,7 +1,19 @@
 **Prérequis**
 Connaitre les adresses IP des VMs a configurer
 
+""Config pour exporter les OUTPUTS Terraform dans un fichier JSON""
+```
+output "vm_ip_list" {
+  value = [
+    for vm in proxmox_vm_qemu.my_vms : vm.ip_address
+  ]
+}
+```
 ""Commande pour exporter les OUTPUTS Terraform dans un fichier JSON""
+```
+terraform output -json > terraform_outputs.json
+```
+
 
 **Créer un inventaire**
 ```
