@@ -39,29 +39,29 @@ sudo apt install ansible -y
 ## **4️⃣ Configuration des connexions SSH**
 ### **Génération d'une paire de clés SSH**
 
-Sur la machine de contrôle on créer des cléf ssh pour chaques VM que Ansible devra accèder, exécuter la commande suivante pour générer une clé SSH qui correspond à une VM :
+Sur la machine de contrôle on créer des clés SSH pour chaques VMs que Ansible devra administer. Exécuter la commande suivante pour générer une clé SSH qui correspond à une VM :
 ```bash
-ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_vm1
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_vmX
 ```
 Cela générera deux fichiers :
 ```
-~/.ssh/id_rsa_ansible (clé privée)
-~/.ssh/id_rsa_ansible.pub (clé publique)
+~/.ssh/id_rsa_vmX (clé privée)
+~/.ssh/id_rsa_vmX.pub (clé publique)
 ```
 Pour chaques paires de clés, copier la clé publique dans le fichier authorized_keys de la VM concernée :
 ```
-ssh-copy-id -i ~/.ssh/id_rsa_vm1.pub user@hostname
+ssh-copy-id -i ~/.ssh/id_rsa_vmX.pub user@vmX_ip_address
 ```
-> - user -> nom d'utilisateur de l'hôte distant 
-> - hostname -> adresse IP ou nom d'hôte du serveur distant
+> ```user``` nom d'utilisateur de l'hôte distant <br>
+> ```vmX_ip_address``` adresse IP de la VM concernée
 
-Si la commande ssh-copy-id n'est pas disponible, voici comment copier manuellement la clé publique en se connectant au serveur distant et en ajoutant la clé à ~/.ssh/authorized_keys :
+Si la commande ssh-copy-id n'est pas disponible voici comment copier manuellement la clé publique :
 ```
-cat ~/.ssh/id_rsa.pub | ssh user@hostname 'cat >> ~/.ssh/authorized_keys'
+cat ~/.ssh/id_rsa_vm1.pub | ssh user@ip_serveur_controle 'cat >> ~/.ssh/authorized_keys'
 ```
 Tester la connexion ssh, ça doit fonctionner sans devoir taper de mot de passe.
 ```
-ssh user@hostname
+ssh -i ~/.ssh/id_rsa_vmX user@vmX_ip_address
 ```
 ---
 
