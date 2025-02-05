@@ -113,18 +113,36 @@ ansible-galaxy init roles/nginx
 
 ### **Structure du rôle**
 ```
-roles/nginx/
-│── tasks/
-│   ├── main.yml  # Tâches principales
-│── handlers/
-│   ├── main.yml  # Actions déclenchées après certaines tâches
-│── vars/
-│   ├── main.yml  # Variables spécifiques au rôle
-│── defaults/
-│   ├── main.yml  # Variables par défaut
-│── meta/
-│   ├── main.yml  # Métadonnées du rôle
-│── README.md     # Documentation du rôle
+site.yml                  # Playbook principal
+inventaire.ini            # Fichier d'inventaire
+roles/
+└── nginx/                # Nom du rôle
+    ├── tasks/            # Contient les tâches
+    │   └── main.yml      # Point d'entrée principal des tâches
+    ├── handlers/         # Contient les handlers
+    │   └── main.yml      # Point d'entrée pour les handlers
+    ├── templates/        # Contient les templates Jinja2 (fichiers de config)
+    │   └── nginx.conf.j2 # Exemple de template Nginx
+    ├── files/            # Contient les fichiers statiques à copier
+    ├── vars/             # Contient les variables spécifiques au rôle
+    │   └── main.yml      
+    ├── defaults/         # Variables par défaut du rôle
+    │   └── main.yml      
+    ├── meta/             # Métadonnées (dépendances du rôle)
+    │   └── main.yml      
+    └── tasks/main.yml
+```
+> - Exemple : roles/nginx/templates/nginx.conf.j2
+```
+server {
+    listen 80;
+    server_name {{ inventory_hostname }};
+    root /var/www/html;
+}
+```
+> - Exemple : roles/nginx/vars/main.yml
+```yaml
+nginx_port: 80
 ```
 
 ---
@@ -133,24 +151,22 @@ roles/nginx/
 
 ### **📌 `tasks/main.yml`**
 ```yaml
-- name: Mettre à jour les paquets
-  apt:
-    update_cache: yes
-
+---
 - name: Installer Nginx
   apt:
     name: nginx
     state: present
 
-- name: Démarrer et activer Nginx
-  service:
-    name: nginx
-    state: started
-    enabled: yes
+- name: Copier le fichier de configuration depuis un template
+  template:
+    src: nginx.conf.j2
+    dest: /etc/nginx/nginx.conf
+  notify: Redémarrer Nginx
 ```
 
 ### **📌 `handlers/main.yml`**
 ```yaml
+---
 - name: Redémarrer Nginx
   service:
     name: nginx
@@ -164,13 +180,12 @@ Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle dire
 
 ### **Fichier `install_nginx.yml`**
 ```yaml
-- name: Déploiement de Nginx sur les serveurs
+---
+- name: Déploiement et configuration de Nginx
   hosts: vms
   become: yes
-  tasks:
-    - include_tasks: "../tasks/main.yml"
-  handlers:
-    - include_tasks: "../handlers/main.yml"
+  roles:
+    - nginx
 ```
 
 ---
