@@ -131,7 +131,6 @@ roles/nginx/
 
 ### **📌 `tasks/main.yml`**
 ```yaml
----
 - name: Mettre à jour les paquets
   apt:
     update_cache: yes
@@ -150,7 +149,6 @@ roles/nginx/
 
 ### **📌 `handlers/main.yml`**
 ```yaml
----
 - name: Redémarrer Nginx
   service:
     name: nginx
