@@ -34,21 +34,23 @@ sudo apt install ansible -y
 
 ---
 
+---
+
 ## **4️⃣ Configuration des connexions SSH**
 ### **Génération d'une paire de clés SSH**
 
-Sur la machine de contrôle, exécutez la commande suivante pour générer une clé SSH :
+Sur la machine de contrôle on créer des cléf ssh pour chaques VM que Ansible devra accèder, exécuter la commande suivante pour générer une clé SSH qui correspond à une VM :
 ```bash
-ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_ansible
+ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa_vm1
 ```
 Cela générera deux fichiers :
 ```
 ~/.ssh/id_rsa_ansible (clé privée)
 ~/.ssh/id_rsa_ansible.pub (clé publique)
 ```
-Copier la clé publique dans le fichier authorized_keys du serveur distant pour autoriser l’accès SSH :
+Pour chaques paires de clés, copier la clé publique dans le fichier authorized_keys de la VM concernée :
 ```
-ssh-copy-id -i ~/.ssh/id_rsa.pub user@hostname
+ssh-copy-id -i ~/.ssh/id_rsa_vm1.pub user@hostname
 ```
 > - user -> nom d'utilisateur de l'hôte distant 
 > - hostname -> adresse IP ou nom d'hôte du serveur distant
