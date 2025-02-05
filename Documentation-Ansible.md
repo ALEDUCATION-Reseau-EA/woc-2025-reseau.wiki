@@ -14,12 +14,21 @@ output "vm_ip_list" {
 terraform output -json > terraform_outputs.json
 ```
 
+**Configuration de l'environnement Ansible**
+""Installation d'Ansible sur une machine de contrôle""
+```
+sudo apt update
+sudo apt install ansible
+
+```
 
 **Créer un inventaire**
+Dans le PATH 
 ```
-# Inventaire pour une infrastructure Proxmox avec 4 serveurs physiques
-# Chaque serveur physique héberge plusieurs VMs
-
+/etc/ansible/hosts
+```
+L'exemple de fichier suivant décrit un inventaire pour une infrastructure Proxmox avec 4 serveurs physiques ou chaque serveur physique héberge plusieurs VMs
+```
 [physical1]
 vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu
 vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu
@@ -48,8 +57,35 @@ physical4
 ansible_ssh_private_key_file=/home/youruser/.ssh/id_rsa
 
 ```
+A ce moment, il peut s'averer utile de tester la connectivité 
+```
+ansible all -m ping
+```
 
 **Créer un playbook**
+L'exemple de fichier suivant installe un serveur Ngnix
+"install_nginx.yml":
+```
+- name: Installer Nginx sur les serveurs DMZ
+  hosts: dmz
+  become: yes
+  tasks:
+    - name: Mettre à jour les paquets
+      apt:
+        update_cache: yes
+        
+    - name: Installer Nginx
+      apt:
+        name: nginx
+        state: present
+        
+    - name: Démarrer et activer Nginx
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+
+```
 
 **Configurer les connections SSH**
 
