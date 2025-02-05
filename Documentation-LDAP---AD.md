@@ -49,11 +49,13 @@ Nous pourrions dans un certain aspect mettre le groupe “Invitée” en univers
 
 [Wiki sur le setup de l'AD sur un windows server 2022](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#cr%C3%A9ation-des-diff%C3%A9rentes-parties-de-active-directory)
 
-Nous allons maintenant nous occuper de créer les différents intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système.                     
+Nous allons maintenant nous occuper de créer les différents intervenants de notre Active Directory. Tout d'abord nous aurons les utilisateurs qui sont souvent associés aux employés. Ensuite, nous aurons les groupes qui vont nous permettre de regrouper nos utilisateurs. Pour finir, nous aurons les ordinateurs qui vont représenter les différentes machines de notre système.  
+                   
 Nous aurons donc comme OUs :                                                                           
 🔹 Utilisateur (User) : Représente un compte utilisateur avec un login/mot de passe.                                                                   
 🔹 Groupe (Group) : Contient plusieurs utilisateurs pour gérer les permissions.                                                                            
-🔹 Ordinateur (Computer) : Correspond aux postes clients et serveurs du réseau.                                                                         
+🔹 Ordinateur (Computer) : Correspond aux postes clients et serveurs du réseau.  
+                                                                       
 
 ```
 aleducation.be 
