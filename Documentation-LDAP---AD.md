@@ -45,6 +45,20 @@ Ces groupes ne sont utilisables que dans le contexte des domaines et sous-domain
 
 Nous pourrions dans un certain aspect mettre le groupe “Invitée” en universal pour qu’il puisse être accessible par les deux entreprises, néanmoins, il devra être prédéfinis dans le catalogue globale regroupant des éléments de l’ensemble de la forêt.
 
+# Script pour automatiser les OUs, groupes et utilisateurs
+`# Définir le nom du domaine
+$domainName = "votre_domaine.local"
+
+# Créer l'unité d'organisation "Utilisateurs"
+New-ADOrganizationalUnit -Name "Utilisateurs" -Path "DC=$domainName"
+
+# Créer l'unité d'organisation "Groupes"
+New-ADOrganizationalUnit -Name "Groupes" -Path "DC=$domainName"
+
+# Afficher un message de confirmation
+Write-Host "Les unités d'organisation 'Utilisateurs' et 'Groupes' ont été créées avec succès."
+`
+
 # Démarche
 
 [Wiki sur le setup de l'AD sur un windows server 2022](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#cr%C3%A9ation-des-diff%C3%A9rentes-parties-de-active-directory)
