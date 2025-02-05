@@ -68,33 +68,30 @@ ssh user@hostname
 ### **Fichier d’inventaire (`/etc/ansible/hosts`)**
 Dans un environnement Proxmox avec **4 serveurs physiques** et plusieurs VMs par serveur :
 
-```ini
-[physical1]
-vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu
-vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu
+```[physical1]
+vm1_physical1 ansible_host=192.168.10.101 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm2_physical1 ansible_host=192.168.10.102 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 
 [physical2]
-vm1_physical2 ansible_host=192.168.10.201 ansible_user=ubuntu
-vm2_physical2 ansible_host=192.168.10.202 ansible_user=ubuntu
+vm1_physical2 ansible_host=192.168.10.201 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm2_physical2 ansible_host=192.168.10.202 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 
 [physical3]
-vm1_physical3 ansible_host=192.168.10.301 ansible_user=ubuntu
-vm2_physical3 ansible_host=192.168.10.302 ansible_user=ubuntu
+vm1_physical3 ansible_host=192.168.10.301 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm2_physical3 ansible_host=192.168.10.302 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 
 [physical4]
-vm1_physical4 ansible_host=192.168.10.401 ansible_user=ubuntu
-vm2_physical4 ansible_host=192.168.10.402 ansible_user=ubuntu
+vm1_physical4 ansible_host=192.168.10.401 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
+vm2_physical4 ansible_host=192.168.10.402 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/id_rsa_ansible
 
-# Groupe global regroupant toutes les VMs
 [vms:children]
 physical1
 physical2
 physical3
 physical4
 
-# Variables globales : définit le chemin de la clé SSH privée
 [all:vars]
-ansible_ssh_private_key_file=/home/youruser/.ssh/id_rsa
+ansible_ssh_common_args='-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null'
 ```
 
 ### **Tester la connectivité des VMs**
@@ -165,13 +162,14 @@ roles/nginx/
 Plutôt que d’écrire toutes les tâches dans un seul fichier, on appelle directement le rôle.
 
 ### **Fichier `install_nginx.yml`**
-```yaml
----
-- name: Déploiement de Nginx sur les serveurs DMZ
-  hosts: dmz
+```
+- name: Déploiement de Nginx sur les serveurs
+  hosts: vms
   become: yes
-  roles:
-    - nginx
+  tasks:
+    - include_tasks: "../tasks/main.yml"
+  handlers:
+    - include_tasks: "../handlers/main.yml"
 ```
 
 ---
