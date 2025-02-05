@@ -112,7 +112,7 @@ ansible-galaxy init roles/nginx
 ### **Structure du rôle**
 ```
 install_nginx.yml         # Playbook principal
-inventaire.ini            # Fichier d'inventaire
+inventory.ini            # Fichier d'inventaire
 roles/
 └── nginx/                # Nom du rôle
     ├── tasks/            # Contient les tâches
