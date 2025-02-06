@@ -27,16 +27,14 @@
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
 - [Documentation Packer](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Packer)
 
-### 4. 📝 Guides & Bonnes Pratiques
-
-### 5. 💡 Troubleshooting
+### 4. 💡 Troubleshooting
 - [TroubleShooting serverOne](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Troubleshooting-Proxmox-ServerOne-03-02-25-%E2%80%90%E2%80%90--04-02-25)
 - [TroubleShooting serverTwo](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Troubleshooting-Proxmox-ServerTwo-03-02-25-%E2%80%90%E2%80%90-04-02-25)
 - [TroubleShooting serverThree](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Troubleshooting-Proxmox-ServerThree-03-02-25-%E2%80%90%E2%80%90-04-02-25)
 - [TroubleShooting PfSense](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Debug-PfSense)
 - [TroubleShooting Proxmox](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/TroubleShooting-Permission-Proxmox)
 
-### 6. 🛡️ Support & Contribution
+### 5. 🛡️ Support & Contribution
 - [Support](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Support)
 - [Contribution](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Contribution)
 
