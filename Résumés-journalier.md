@@ -140,6 +140,16 @@ Le document détaille les éléments clés à mettre en place en termes de sécu
 <details>
 <summary>Jour 3</summary>  
 
+# Résumé de la troisième journée
+
+1️⃣ 8h55 - 9h15 : Réunion du matin avec l'ensemble du groupe 
+2️⃣ 9h15 - 12h : Travail individuel sur les tâches personnelles
+3️⃣ 12h - 13h : Pause de midi
+4️⃣ 13h - 16h30 : Travail individuel sur les tâches personnelles
+5️⃣ 15h40 - 16h25 : Réunion intergroupe
+6️⃣ 16h30 - 16h50 : Réunion avec l'ensemble du groupe pour parler de l'avancement et des problèmes de l'infrastructure
+7️⃣ 16h50 - 18h : Travail individuel sur les tâches personnelles
+
 ### 📌 1. Documentation Ansible  
 Documentation d'Ansible qui sert à la gestion de la configuration qui automatise le stockage, les serveurs et la mise en réseau.  
 [DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Ansible)  
