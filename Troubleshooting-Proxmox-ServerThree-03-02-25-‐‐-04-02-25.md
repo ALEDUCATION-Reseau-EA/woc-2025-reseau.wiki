@@ -30,8 +30,6 @@ Ce message indique que l’écran pourrait être la source du problème.
 ---
 
 ### **2. Analyse et Diagnostic**  
-- **Étapes de diagnostic effectuées :**  
-  Nous avons installé Proxmox sur le serverThree et nous avons branché le serverThree sur 4 écrans différent afin d'en trouvé un qui étais compatible. On a également tenté de réinstaller Proxmox sur le serveurThree plusieurs fois mais le même problème apparaissais sur tous les écran qu'on a testé. Nous avons étalement tenté de branché l'écran sur un port VGA différent du serveur.
 
 - **Hypothèses testées :**  
   **Hypothèse 1 :** Nous avons d'abord pensé que l'écran utilisé était incompatible, ce qui nous a poussés à tester le serveur avec plusieurs autres écrans. Tous les écrans affichaient le même message d'erreur, nous avons donc écarté cette hypothèse.
