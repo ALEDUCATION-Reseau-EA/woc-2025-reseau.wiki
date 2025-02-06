@@ -55,5 +55,5 @@ Dans /etc/bind/named.conf.options
 `  
 
 * Tester avec `sudo systemctl restart bind9`  
-`dig web.intra.ephec.local @10.1.1.20
+`dig web.intra.ephec.local @10.1.1.20  
 nslookup web.intra.ephec.local 10.1.1.20`  
