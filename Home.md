@@ -28,7 +28,9 @@
 
 ### 4. 📝 Guides & Bonnes Pratiques
 
+## 5. 🛠️ Troubleshooting
 
-### 5. 🛡️ Support & Contribution
+## 6. 🛡️ Support & Contribution
+
 
 
