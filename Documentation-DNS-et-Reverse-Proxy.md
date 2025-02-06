@@ -1,3 +1,5 @@
+# DNS  
+
 1. Installer Bind9 sous Linux  
 `sudo apt update && sudo apt install bind9 -y`  
   
@@ -57,3 +59,51 @@ Dans /etc/bind/named.conf.options
 * Tester avec `sudo systemctl restart bind9`  
 `dig web.intra.ephec.local @10.1.1.20  
 nslookup web.intra.ephec.local 10.1.1.20`  
+
+# Reverse Proxy  
+
+1. Installer Nginx  
+`sudo apt update && sudo apt install nginx -y`  
+
+2. Vérifier qu'il est lancé  
+`sudo systemctl enable --now nginx`  
+
+3. Configuration du Reverse Proxy  
+`sudo nano /etc/nginx/sites-available/reverse-proxy`  
+`server {
+    listen 80;
+    server_name web.ephec.local;
+
+    location / {
+        proxy_pass http://10.1.3.20;  # Serveur web interne
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+
+server {
+    listen 80;
+    server_name api.ephec.local;
+
+    location / {
+        proxy_pass http://10.1.3.40;  # Serveur API interne
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+`  
+4. Active la config  
+`sudo ln -s /etc/nginx/sites-available/reverse-proxy /etc/nginx/sites-enabled/
+sudo systemctl reload nginx
+`  
+5. Tester le Reverse Proxy  
+`sudo systemctl status nginx`  
+`curl -I http://web.ephec.local
+curl -I http://api.ephec.local
+`  
+
+
