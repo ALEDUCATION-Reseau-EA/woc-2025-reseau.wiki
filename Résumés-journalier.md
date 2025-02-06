@@ -211,13 +211,13 @@ Le disque sera set en bootable
 L'installation de proxmox sera booter et fonctionnel par le systeme.  
 
 ### 📌 5. Documentation TroubleShooting  
-Création de la documentation pour les troubleshooting :
+Création de la documentation pour les troubleshooting :  
 
-Installation proxmox impossible serveur 1 (problème raid) ✅
-Installation proxmox impossible serveur 2 (problème raid + config raid down) ✅
-Installation Proxmox impossible serveur 3 (problème écran)✅
-Debug PfSense ✅
-Permissions Proxmox ✅  
+Installation proxmox impossible serveur 1 (problème raid) ✅  
+Installation proxmox impossible serveur 2 (problème raid + config raid down) ✅  
+Installation Proxmox impossible serveur 3 (problème écran)✅  
+Debug PfSense ✅  
+Permissions Proxmox ✅    
 
 ### 📌 6. Documentation Raid  
 Documentation pour setup de Raid sur les serveurs.
