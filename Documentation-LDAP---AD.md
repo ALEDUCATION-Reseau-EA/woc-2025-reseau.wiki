@@ -45,28 +45,6 @@ Ces groupes ne sont utilisables que dans le contexte des domaines et sous-domain
 
 Nous pourrions dans un certain aspect mettre le groupe “Invitée” en universal pour qu’il puisse être accessible par les deux entreprises, néanmoins, il devra être prédéfinis dans le catalogue globale regroupant des éléments de l’ensemble de la forêt.
 
-# Script pour automatiser les OUs, groupes et utilisateurs
-## Génération des unités d'organisation
-```powershell
-$domainName = "votre_domaine.local"
-New-ADOrganizationalUnit -Name "Utilisateurs" -Path "DC=$domainName"
-New-ADOrganizationalUnit -Name "Groupes" -Path "DC=$domainName"
-Write-Host "Les unités d'organisation 'Utilisateurs' et 'Groupes' ont été créées avec succès."
-```
-
-## Génération des groupes
-```powershell
-$domainName = "votre_domaine.local"
-New-ADGroup -Name "IT" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Administration" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Formateur" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Direction" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Secrétariat" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Web" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-New-ADGroup -Name "Invitée" -GroupCategory Security -Path "OU=Groupes,DC=$domainName"
-Write-Host "Les groupes ont été créés avec succès dans l'unité d'organisation 'Groupes'."
-```
-
 # Démarche
 
 [Wiki sur le setup de l'AD sur un windows server 2022](https://github.com/He202120/Admin-des-Reseaux-Wiki-Grp-13/wiki/Troisi%C3%A8me-tp#cr%C3%A9ation-des-diff%C3%A9rentes-parties-de-active-directory)
