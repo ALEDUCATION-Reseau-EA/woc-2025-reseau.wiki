@@ -173,4 +173,58 @@ Configurer le PfSense sur serverTwo qui doit :
 ### 📌 4. Documentation proxy  
 Squid est un serveur proxy open-source largement utilisé pour optimiser l’accès au web, améliorer la sécurité et contrôler le trafic réseau. Il agit comme un intermédiaire entre les clients et les serveurs web, permettant de mettre en cache les requêtes HTTP, de filtrer le contenu et de gérer les connexions internet de manière efficace.  
 [DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
+</details>  
+
+<details>
+<summary>Jour 4</summary>  
+
+### 📌 1. Configuration PfSense  
+Configurer le PfSense sur serverTwo qui doit :
+
+Appliquer les règles de pare-feu
+Permettre à tous les proxmox d'accèder au réseaux externe  
+
+### 📌 2. Configuration des switchs  
+il faut configurer 2 switchs pyhsiques :
+- Un switch qui servira à la communication entre les serveurs (il n'est pas sensé avoir de configuration **il sera peut être nécessaire
+d'y définir les différents VLANS)
+- Un switch définit dans le schémas topologie qui fera le lien entre la zone user et le firewall de la zone srv-prox-prod-01, on y
+retrouvera un vlan ainsi que les mesures de sécurité appropriés.  
+
+### 📌 3. Documentation roaming profile  
+Recherche de la documentation pour l'implémentation de la synchronisation de profile par poste.
+[Documentation Roaming Profile](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Roaming-Profile)
+
+Informations générale
+* Utilité
+* Explication de l'utilisation
+* Démarche  
+
+### 📌 4. Configuration RAID ServerOne  
+Suite au troubleshooting du ServerOne, nous avons établi la cause du problème et c'était la configuration RAID.
+Il faut donc la configurer.
+
+La tâche sera fini quand :
+
+Le disque raid sera créer
+Le disque sera set en bootable
+L'installation de proxmox sera booter et fonctionnel par le systeme.  
+
+### 📌 5. Documentation TroubleShooting  
+Création de la documentation pour les troubleshooting :
+
+Installation proxmox impossible serveur 1 (problème raid) ✅
+Installation proxmox impossible serveur 2 (problème raid + config raid down) ✅
+Installation Proxmox impossible serveur 3 (problème écran)✅
+Debug PfSense ✅
+Permissions Proxmox ✅  
+
+### 📌 6. Documentation Raid  
+Documentation pour setup de Raid sur les serveurs.
+
+Documentation RAID permettant de reproduire la manoeuvre.  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-RAID)  
+
+### 📌 7. Documentation DNS et Reverse Proxy  
+[DOC](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-DNS-et-Reverse-Proxy)
 </details>
