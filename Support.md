@@ -4,7 +4,7 @@ Nous avons bénéficié du soutien et des enseignements suivants pour mener à b
 
 ## 📚 **Cours et encadrement**  
 - **Cours d’Administration Systèmes (Admin 3)** dispensé par **M. Halin** et **Mme Vandenshrieck** 🖥️  
-- **Cours de Sécurité Réseaux** assuré par **M. Vandenshrieck** 🔐  
+- **Cours de Sécurité Réseaux** assuré par **M. Schalkwijk** 🔐  
 
 Leurs enseignements et conseils ont été essentiels pour la mise en place et le bon déroulement de notre infrastructure. 🚀  
 
