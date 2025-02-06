@@ -26,7 +26,7 @@
 
 ### ✅ **3. Actions Correctives et Résolution**  
 - **📊 Résultats des tests post-correction :**  
-  Le problème a été interrompu par un autre problème plus profond rencontré lors du troubleshooting suivant (la machine a été supprimée en raison de ce troubleshooting).  
+  Le problème a été interrompu par un autre problème plus profond rencontré lors du troubleshooting suivant (la machine a été supprimée en raison de ce [troubleshooting](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/TroubleShooting-Permission-Proxmox)).  
 - **⏱️ Temps de résolution :**  
   4 heures  
 
