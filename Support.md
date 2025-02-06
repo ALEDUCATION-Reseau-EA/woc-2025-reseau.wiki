@@ -3,16 +3,14 @@
 Nous avons bénéficié du soutien et des enseignements suivants pour mener à bien ce projet : 
 
 ### AD/LDAP
-* Pour l'Home directory: https://www.youtube.com/watch?v=Ry2--wJ9Tfc&t=400s
-* Rajouter un poste à son domain: https://www.youtube.com/watch?v=SsN8pwIE1_Y&t=252s
-* Créer un domain: https://www.youtube.com/watch?v=6ig5vTzME20&t=12s
-* Activer les pings sur le firewall: https://www.youtube.com/watch?v=IEy0HfQ5vNI
-* Activer le compte invitée: https://learn.microsoft.com/en-us/defender-for-identity/built-in-active-directory-guest-account-is-enabled
+* [Home directory vidéo](https://www.youtube.com/watch?v=Ry2--wJ9Tfc&t=400s)
+* [Activez le ping sur le firewall des postes](https://www.youtube.com/watch?v=IEy0HfQ5vNI)
+* [Activez le compte invitée](https://learn.microsoft.com/en-us/defender-for-identity/built-in-active-directory-guest-account-is-enabled)
 
 ### Services de mise à jour (WSUS)
-* Tuto de sur le déploiement: https://learn.microsoft.com/en-us/defender-for-identity/built-in-active-directory-guest-account-is-enabled
-* Documentation: https://learn.microsoft.com/fr-fr/windows/deployment/update/waas-manage-updates-wsus
-* Explication vidéo: https://www.youtube.com/watch?v=Yhfrq41M_24&list=PLSuzYIVSEUT7zyEuNESAbrQclkb6IOZoi
+* [Tuto de sur le déploiement](https://learn.microsoft.com/en-us/defender-for-identity/built-in-active-directory-guest-account-is-enabled)
+* [Documentation](https://learn.microsoft.com/fr-fr/windows/deployment/update/waas-manage-updates-wsus)
+* [Explication vidéo](https://www.youtube.com/watch?v=Yhfrq41M_24&list=PLSuzYIVSEUT7zyEuNESAbrQclkb6IOZoi)
 
 ## 📚 **Cours et encadrement**  
 - **Cours d’Administration Systèmes (Admin 3)** dispensé par **M. Halin** et **Mme Vandenshrieck** 🖥️  
