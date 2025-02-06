@@ -28,5 +28,6 @@
 
 ## 5. 💡 Troubleshooting
 - [TroubleShooting serverOne](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Troubleshooting-Proxmox-ServerOne-03-02-25-%E2%80%90%E2%80%90--04-02-25)
+- [TroubleShooting serverTwo](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Troubleshooting-Proxmox-ServerTwo-03-02-25-%E2%80%90%E2%80%90-04-02-25)
 
 ## 6. 🛡️ Support & Contribution
