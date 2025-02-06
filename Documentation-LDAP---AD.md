@@ -100,6 +100,12 @@ La dernière démarche est de vous rendre dans le ADUC du serveur AD et sélecti
 
 **_La direction doit avoir accès à tous les dossiers partagés._**
 
+(pour le sharing de dossiers pour chaque utilisateurs peu importe le départements, il faut : 
+* donner le contrôle totale du home directory de son user
+* le user crée un dossier qu'il souhaite partager
+* il donne autorisation aux users qu'il souhaite partager
+)
+
 ## Implémentation des stratégies de groupe (GPO)
 
 Les Group Policy Objects (GPO) permettent d’imposer des règles de sécurité et configurations réseau aux utilisateurs et machines.
