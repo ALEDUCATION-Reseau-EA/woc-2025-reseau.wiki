@@ -231,5 +231,59 @@ Mettre en place ce genre d’infrastructure nous apporte:
 
 **En termes de sécurité, les mises à jour permettent d’ajouter des fonctionnalités utiles, de fixer ou corriger des bugs fonctionnels ou bugs de sécurité.**
 
-**_On réduit les potentielles vulnérabilités connues et les chances d’être touchées par des cyberattaques dangereuses._**
+**_On réduit les potentielles vulnérabilités connues et les chances d’être touchées par des cyberattaques dangereuses._**  
+
+# Autres solutions pour la gestion des mises à jour  
+
+Il existe également d'autres options pour effectuer des mises à jour, que vous pouvez envisager si vous recherchez une solution plus complète ou si vous souhaitez plus de flexibilité. Par exemple, la mise en place de Microsoft Endpoint Configuration Manager (anciennement SCCM) ou de Windows Autopilot. Vous trouverez ci-dessous plus de précisions concernant ces deux options.
+
+## Microsoft Endpoint Configuration Manager  
+
+Il fait partie de la famille de produits Microsoft Intune qui est une solution intégrée pour la gestion de tous vos appareils. Microsoft réunit Gestionnaire de configuration et Intune, sans migration complexe, tout en tirant parti de la puissance du cloud Microsoft à votre rythme.
+
+### Mesures pour déployer ?  
+
+Pour déployer MECM (SCCM), vous avez besoin de serveurs dédiés, dont un serveur principal et éventuellement des serveurs secondaires, ainsi qu'un serveur SQL pour la gestion des bases de données. Une bande passante suffisante est nécessaire pour la communication et la distribution des mises à jour et applications. MECM s'intègre mieux avec Active Directory pour gérer les groupes d’utilisateurs et d’appareils. Vous devez également prévoir des licences et coûts de maintenance. En termes de logiciels, vos serveurs et clients doivent être compatibles avec MECM, et un serveur SQL récent est recommandé. Enfin, des administrateurs systèmes qualifiés sont nécessaires pour gérer MECM, Windows Server, SQL Server et les mises à jour.
+
+### Procédure  
+[youtube]
+
+### Avantages  
+- **Gestion complète du cycle de vie des appareils** : Déploiement des systèmes d'exploitation, gestion des applications et configurations.
+- **Mises à jour et patching avancés** : Contrôle total des mises à jour avec une gestion flexible et granulaire.
+- **Rapports et monitoring avancés** : Inventaire détaillé et rapports sur les mises à jour et la conformité.
+- **Gestion des appareils mobiles et autres plateformes** : Prise en charge des appareils mobiles (iOS, Android) et autres systèmes (Linux, macOS).
+- **Automatisation et réduction de la charge administrative** : Automatisation des tâches répétitives pour améliorer l'efficacité.
+
+### Inconvénients  
+- **Coût élevé** : Licences, maintenance, support et mises à jour régulières peuvent représenter un investissement important.
+- **Complexité de mise en œuvre et de gestion** : Nécessite des ressources spécialisées et peut entraîner des coûts de formation.
+- **Dépendance à l'infrastructure Active Directory** : Fonctionne de manière optimale avec Active Directory, rendant l'intégration plus difficile sans cette infrastructure.
+- **Besoins en ressources matérielles et réseau** : Nécessite une infrastructure réseau et des serveurs puissants, particulièrement pour de grandes entreprises.
+- **Maintenance continue** : Demande une gestion continue des mises à jour, des déploiements et des fonctionnalités pour éviter des ralentissements ou des inefficacités.
+
+## Windows Autopilot  
+
+C’est un ensemble de technologies qui automatisent la configuration de nouveaux appareils, afin de faciliter leur déploiement et d'améliorer la productivité. Il est également utilisé pour réinitialiser, réutiliser et récupérer des appareils. 
+
+### Mesures pour déployer ?  
+
+Pour déployer Windows Autopilot sur un environnement Windows Server 2022, il faut d’abord s’assurer que le serveur est bien configuré pour supporter l’intégration avec Azure Active Directory (Azure AD). Vous devrez aussi configurer un profil Autopilot, qui définira les paramètres de déploiement et de configuration des appareils. De plus, vérifiez que le réseau du serveur dispose de la bande passante nécessaire pour gérer les déploiements et les mises à jour. N'oubliez pas de tester d’abord sur quelques machines pour éviter tout problème lors du déploiement à grande échelle. Assurez-vous également que votre équipe IT est formée pour gérer et résoudre les problèmes éventuels.
+
+### Procédure  
+[lien]
+
+### Avantages  
+- **Automatisation des mises à jour initiales** : Les appareils déployés via Autopilot reçoivent automatiquement les dernières mises à jour dès leur premier démarrage, sans besoin d'images pré-configurées.
+- **Simplicité et réduction des coûts** : Autopilot réduit l'intervention humaine et les coûts liés à la gestion des mises à jour, en automatisant leur application au moment du déploiement.
+- **Gestion des appareils à distance** : Autopilot permet de configurer et mettre à jour les appareils à distance via le cloud, sans nécessiter de serveur local ou de connexion spécifique.
+- **Flexibilité dans la gestion des mises à jour** : Avec Windows Update for Business, Autopilot permet aux administrateurs de gérer les fenêtres et canaux de mise à jour, offrant un contrôle optimal.
+- **Simplification de la configuration des mises à jour** : Les appareils sont automatiquement configurés pour recevoir les mises à jour sans tâches manuelles, simplifiant la gestion par rapport à des outils comme WSUS.
+
+### Inconvénients  
+- **Dépendance aux services cloud** : Windows Autopilot nécessite une infrastructure cloud (Azure AD, Intune), ce qui peut entraîner des coûts supplémentaires et des interruptions si les services cloud rencontrent des problèmes.
+- **Gestion moins granulaire des mises à jour** : Autopilot offre moins de contrôle sur les mises à jour des applications tierces et ne gère pas aussi précisément les mises à jour non-Windows, contrairement à des solutions comme MECM.
+- **Limitations dans les scénarios complexes** : Pour des configurations spécifiques ou des personnalisations poussées, Autopilot peut être insuffisant, nécessitant des outils comme MECM ou des images personnalisées.
+- **Problèmes de compatibilité avec les appareils existants** : Les appareils non enregistrés dans Azure AD ou Intune nécessitent des étapes supplémentaires pour être gérés via Autopilot, compliquant son adoption dans les organisations avec un parc d’appareils déjà en place.
+
 
