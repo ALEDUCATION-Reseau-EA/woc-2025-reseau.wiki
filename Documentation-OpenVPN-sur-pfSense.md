@@ -37,6 +37,19 @@ La gestion des utilisateurs se fait via **System > User Manager**. Créez un nou
 
 L’utilisateur ainsi créé pourra se connecter au VPN avec ses identifiants ou, si configuré, avec un certificat personnel.
 
+### Étapes à suivre pour la configuration
+<details>
+  <summary>Cliquer pour afficher la documentation</summary>
+
+![image](https://github.com/user-attachments/assets/4cda84e0-e6b8-4380-8dca-ff1d7c430c9a)  
+
+![image](https://github.com/user-attachments/assets/6e7eb9f3-c5e1-43bb-9d45-98d62af6c6ca)  
+
+![image](https://github.com/user-attachments/assets/41b82e0b-f732-417e-8449-49ce2541d356)  
+
+
+</details>
+
 ---
 
 ## Certificats et utilisateurs prêts
