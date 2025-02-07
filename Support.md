@@ -34,3 +34,19 @@ Voici une sélection de ressources utiles pour la **virtualisation de PfSense su
 
 Ces ressources permettent de mieux comprendre **l’intégration de PfSense** dans un environnement **Proxmox** et d'optimiser son **déploiement réseau**. 🛠️📡  
 
+## 📖 **Documentation roaming profile:**
+
+Voila les ressource utilisé pour le roaming profile:
+
+- [Documentation Microsoft officielle](https://learn.microsoft.com/en-us/windows-server/storage/folder-redirection/folder-redirection-rup-overview)
+- [Vidéo utilisé pour la doc des Manip](https://www.youtube.com/watch?v=rxwwDYqcgts&t=315s&ab_channel=MejdiChraki)
+- [Vidéo utilisé pour la doc des Manip](https://www.youtube.com/watch?v=KhD_jHnZckE&t=195s&ab_channel=NumelionIT)
+
+## 📖 **Documentation du Proxy:**
+
+Voila les ressource utilisé pour la documentation de Proxy
+
+- [Document d'installation de SQUID](https://tutos-info.fr/wp-content/uploads/2024/04/TUTORIEL-INSTALLER-LE-PROXY-SQUID-SUR-DEBIAN-12.pdf)
+- [Document de configuration de SQUID](https://docs.redhat.com/fr/documentation/red_hat_enterprise_linux/7/html/networking_guide/sec-squid-configuration#sec-squid-configuration)
+- [Document d'installation d'un proxy et de squid](https://www.it-connect.fr/mise-en-place-et-configuration-dun-proxy-avec-squid/)
+
