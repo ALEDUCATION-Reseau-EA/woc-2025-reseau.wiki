@@ -24,7 +24,7 @@
 - [Documentation Raid](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-RAID)
 - [Documentation Site web](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Site-web)
 - [Documentation Base de données](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Base-de-donn%C3%A9es)
-
+- [VPN Inter-Site](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Rapport-de-Configuration-VPN-Site%E2%80%90to%E2%80%90Site-OpenVPN-via-pfSense)
 ### 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
 - [Documentation Packer](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Packer)
