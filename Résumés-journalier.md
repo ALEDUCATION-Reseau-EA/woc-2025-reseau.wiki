@@ -178,6 +178,15 @@ Squid est un serveur proxy open-source largement utilisé pour optimiser l’acc
 <details>
 <summary>Jour 4</summary>  
 
+# Résumé de la journée
+1️⃣ 9h - 9h30 : Réunion du matin avec l'ensemble du groupe concernant les problèmes qu'on a eu et les solutions proposées
+
+2️⃣ 9h30 - 12h : Travail individuel sur les différentes tâches 
+
+3️⃣ 12h - 13h : Pause de midi
+
+4️⃣ 13h - 18h : Travail individuel sur les différentes tâches personnelles
+
 ### 📌 1. Configuration PfSense  
 Configurer le PfSense sur serverTwo qui doit :
 
