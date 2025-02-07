@@ -83,3 +83,8 @@ Si les serveurs Active Directory doivent répliquer via VPN :
 ## **7. Conclusion**
 Avec cette configuration, les deux entreprises peuvent échanger des données de manière sécurisée via OpenVPN. Ce tunnel VPN permet d’assurer la continuité des services Active Directory et la communication sécurisée entre les deux réseaux.
 
+# Sources : 
+* https://two-oes.medium.com/how-to-setup-site-2-to-site-vpn-with-openvpn-3f50822f4190
+* https://openvpn.net/as-docs/tutorials/tutorial--site-to-site-network.html
+* https://openvpn.net/as-docs/site-to-site-routing.html
+* https://www.smallnetbuilder.com/security/security-howto/how-to-set-up-a-site-to-site-vpn-with-openvpn/
