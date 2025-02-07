@@ -246,7 +246,7 @@ Il fait partie de la famille de produits Microsoft Intune qui est une solution i
 Pour déployer MECM (SCCM), vous avez besoin de serveurs dédiés, dont un serveur principal et éventuellement des serveurs secondaires, ainsi qu'un serveur SQL pour la gestion des bases de données. Une bande passante suffisante est nécessaire pour la communication et la distribution des mises à jour et applications. MECM s'intègre mieux avec Active Directory pour gérer les groupes d’utilisateurs et d’appareils. Vous devez également prévoir des licences et coûts de maintenance. En termes de logiciels, vos serveurs et clients doivent être compatibles avec MECM, et un serveur SQL récent est recommandé. Enfin, des administrateurs systèmes qualifiés sont nécessaires pour gérer MECM, Windows Server, SQL Server et les mises à jour.
 
 ### Procédure  
-[youtube]
+[youtube](https://youtu.be/g64ev6dYP2k?si=JgR3EQm2u5ocQxMn)
 
 ### Avantages  
 - **Gestion complète du cycle de vie des appareils** : Déploiement des systèmes d'exploitation, gestion des applications et configurations.
@@ -271,7 +271,7 @@ C’est un ensemble de technologies qui automatisent la configuration de nouveau
 Pour déployer Windows Autopilot sur un environnement Windows Server 2022, il faut d’abord s’assurer que le serveur est bien configuré pour supporter l’intégration avec Azure Active Directory (Azure AD). Vous devrez aussi configurer un profil Autopilot, qui définira les paramètres de déploiement et de configuration des appareils. De plus, vérifiez que le réseau du serveur dispose de la bande passante nécessaire pour gérer les déploiements et les mises à jour. N'oubliez pas de tester d’abord sur quelques machines pour éviter tout problème lors du déploiement à grande échelle. Assurez-vous également que votre équipe IT est formée pour gérer et résoudre les problèmes éventuels.
 
 ### Procédure  
-[lien]
+[lien](https://learn.microsoft.com/fr-fr/autopilot/tutorial/self-deploying/self-deploying-deploy-device)
 
 ### Avantages  
 - **Automatisation des mises à jour initiales** : Les appareils déployés via Autopilot reçoivent automatiquement les dernières mises à jour dès leur premier démarrage, sans besoin d'images pré-configurées.
