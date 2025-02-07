@@ -23,6 +23,7 @@
 - [Documentation Roaming Profile](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Roaming-Profile)
 - [Documentation Raid](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-RAID)
 - [Documentation Site web](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Site-web)
+- [Documentation Base de données](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Base-de-donn%C3%A9es)
 
 ### 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
