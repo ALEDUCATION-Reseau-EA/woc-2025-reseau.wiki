@@ -19,6 +19,7 @@
 - [Documentation Roaming Profile](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Roaming-Profile)
 - [Documentation DNS et Reverse Proxy](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-DNS-et-Reverse-Proxy)
 - [Documentation Raid](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-RAID)
+- [Documentation Site web](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Site-web)
 
 ## 3. 🛠️ Déploiement et Automatisation
 - [Documentation Scripts](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Scripts-et-automatisation)
