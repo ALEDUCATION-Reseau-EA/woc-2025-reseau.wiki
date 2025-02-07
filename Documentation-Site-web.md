@@ -15,7 +15,7 @@ SolidJS et Solid Start offrent plusieurs avantages par rapport à React :
 - **Chargement efficace** : Tout le site peut être chargé en une seule fois, améliorant ainsi l'expérience utilisateur et le SEO.
 
 ## Déploiement
-Pour déployer ce site web, nous utilisons **Coolify** sur une machine virtuelle Ubuntu, avec une intégration CI/CD pour un déploiement automatisé à chaque push
+Pour déployer ce site web, nous utilisons **Coolify** sur une machine virtuelle Ubuntu, avec une intégration CI/CD à notre GitHub pour un déploiement automatisé à chaque push.
 
 ## URL du site :
 [https://aleducation.be/](https://aleducation.be/)
