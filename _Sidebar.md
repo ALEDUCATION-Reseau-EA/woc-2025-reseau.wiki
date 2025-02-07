@@ -13,6 +13,7 @@
 - [Documentation Ansible](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Ansible)
 - [Documentation RSyslog et Zabbix](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/RSyslog-Zabbix)
 - [Documentation WireGuard](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Wiregard-documentation)  
+- [Documentation OpenVPN sur pfSense](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-OpenVPN-sur-pfSense)
 - [Documentation Antivirus et sauvegarde](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Antivirus-et-sauvegarde)
 - [Documentation Proxy](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-Serveur-Proxy-(Squid))
 - [Documentation LDAP / AD](https://github.com/ALEDUCATION-Reseau-EA/woc-2025-reseau/wiki/Documentation-LDAP---AD)
