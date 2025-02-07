@@ -89,14 +89,28 @@ Nous avons ensuite discuté de l'accès entre nos deux infrastructures.
 # Documentation pour la réunion intergroupe (05/02/2024)
 ## Questions 
 
--Comment arranger l'AD pour les deux groupes ?
+- Comment arranger l'AD pour les deux groupes ?
 
--Quel est le nom complet de votre forêt/domaine ?
+- Quel est le nom complet de votre forêt/domaine ?
 
--Combien de contrôleurs de domaine (DC) avez-vous ? Et où sont-ils situés ?
+- Combien de contrôleurs de domaine (DC) avez-vous ? Et où sont-ils situés ?
 
--Quels types de ressources seront partagées entre les deux forêts ?
+- Quels types de ressources seront partagées entre les deux forêts ?
 
--Quels utilisateurs ou groupes de votre forêt doivent accéder à nos ressources ?
+- Quels utilisateurs ou groupes de votre forêt doivent accéder à nos ressources ?
 
+## Ce que nous avons réussi à mettre en place
 
+- Installation des proxmoxs sur nos 3 serveurs.
+
+- Implémentation du premier firewall (Pfsense) sur notre premier proxmox.
+
+- Accès Internet sur 2 de nos proxmox.
+
+## Les difficultés rencontrées
+
+- Nous ne savions pas comment mettre à jour notre proxmox.
+
+- L'un de nos serveur ne fonctionnait toujours pas.
+
+- Problème avec la NAT dans Pfsense.
