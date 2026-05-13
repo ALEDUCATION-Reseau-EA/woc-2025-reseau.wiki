@@ -6,7 +6,8 @@ Notre Workflow se présente sous la forme d'un tableau Kaban. Voici les différe
 - In review : US ou TT en attente d'une review
 - Done : US ou TT qui a été vérifiée et finie
 
-<img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/1ebf5586-4604-499c-be07-aaeb2a94f722" />
+<img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/1ebf5586-4604-499c-be07-aaeb2a94f722" />  
+
 # 📌 2. Description des Users Story et Tâches Techniques
 ### 🔨 Création d'une US ou d'une TT : 
 - Titre de la US ou TT
@@ -20,7 +21,8 @@ Notre Workflow se présente sous la forme d'un tableau Kaban. Voici les différe
 
 # 📌 3. Gestion des branches 
 La structure de nos branches se présente comme ceci : 
-- Branche main > Branche dev > Branches individuelles
+- Branche main > Branche dev > Branches individuelles  
+
 <img width="432" height="627" alt="image" src="https://github.com/user-attachments/assets/554dc2a0-2339-4283-95f2-3ed616c569c1" />
 
 
